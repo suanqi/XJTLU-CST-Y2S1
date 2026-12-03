@@ -1,0 +1,294 @@
+Line integrals in the complex plane
+            MTH101: Lecture 6
+Last lecture
+
+
+Last lecture we have seen:
+  • Polynomials and rational functions.
+  • The exponential function.
+  • The complex logarithm.
+  • Power functions.
+  • Trigonometric functions.
+  • Hyperbolic functions.
+
+
+
+
+                                          1 / 20
+Overview
+
+
+1. The parametrization of a curve (Path of integration)
+
+2. Complex line integrals
+
+3. Integration by parametrization
+
+4. Integration of analytic functions
+
+
+
+                                                          2 / 20
+The parametrization of a curve
+Consider a curve γ in the complex plane with a parametrization
+                               z(t) = x(t) + iy(t),     t ∈ [a, b].
+
+
+Example
+The parametrization z(t) = t + 3ti, 0 ≤ t ≤ 2, describes a line segment of the line given
+by y = 3x from (0, 0) to (2, 6).
+
+Definition
+We say a curve γ is smooth if it has continuous derivatives and
+                          dz                                     dx          dy
+                ż(t) =      = ẋ(t) + iẏ(t),   where ẋ(t) =      , ẏ(t) = .
+                          dt                                     dt          dt
+
+                                                                                            3 / 20
+Example
+Consider the parametrization
+
+                           z(t) = cos t + i sin t,   t ∈ [0, 2π).
+
+This parametrization describes the circle with radius 1 and center z0 = 0. Note that when
+t increases, the point z(t) moves counterclockwise along the circle. We say that the path
+described by the parametrization is oriented counterclockwise.
+
+
+
+
+                                                                                            4 / 20
+Complex line integrals
+Definition
+Let [a, b] ⊂ R and let γ : [a, b] → C be a parametrization of a curve γ. Let
+a = t0 < t1 < ... < tn = b and let zj = γ(tj ), j ∈ {0, ..., n}. Let ∆zm = zm − zm−1 , where
+m ∈ {1, ..., n}. Then the complex line integral of a function f along γ is defined as
+                             Z                    X
+                                                  n
+                                  f(z) dz = lim         f(ζm )∆zm ,
+                              γ            n→∞
+                                                  m=1
+
+where
+I     ζm is a point that lies on γ between zm−1 and zm . If γ is closed, the notation
+  f(z) dz is often used.
+ γ
+
+
+
+
+                                                                                               5 / 20
+Property (The ML-inequality)
+Theorem
+Let f be a complex function that is bounded on a domain D, by which we mean that there
+exists an M > 0 such that
+                                |f(z)| ≤ M for all z ∈ D.
+Then                              Z
+                                        f(z) dz ≤ ML,
+                                    γ
+
+where L is the length of γ.
+Proof: Exercise.
+
+Remark: Do not expect people who have not used the MTH101 textbook to know what
+“the ML-inequality” is.
+                                                                                         6 / 20
+Example
+                          R        2 dz , if γ is the line segment from 0 to 1 + i.
+Find an upper bound for       γz
+
+
+
+
+                                                                                      7 / 20
+Example
+                          R        2 dz , if γ is the line segment from 0 to 1 + i.
+Find an upper bound for       γz
+
+Solution: The length L of γ is the distance between (0, 0) and (1, 1), so
+                                q                        √
+                           L = (1 − 0)2 + (1 − 0)2 = 2.
+
+As
+                                        |z2 | ≤ 2 for all z on γ,
+we have that                       Z             √
+                                        z2 dz ≤ 2 2 for all z ∈ γ,
+                                    γ
+    √                        R
+so 2 2 is an upper bound for γ z2 dz .
+
+
+                                                                                      8 / 20
+Integration by parametrization
+Theorem (Integration by use of path)
+Let γ be a piecewise smooth path (finitely many smooth curves joined end to end)
+represented by z(t), t ∈ [a, b]. Let f(z) be a continuous function on γ. Then
+                                Z               Z b
+                                    f(z) dz =         f(z(t))ż(t) dt,
+                                γ                a
+
+where ż(t) = ẋ(t) + iẏ(t).
+Note that steps below.
+  • Represent the path γ in the form z(t) (t ∈ [a, b]),
+  • Calculate the derivative ż(t) = dz/dt,
+  • Substitute z(t) in f(z),
+  • Integrate f[z(t)]ż(t) over t from a to b.
+                                                                                   9 / 20
+Basic Properties of Line Integrals
+ 1. Linearity. If f1 and f2 are two continuous functions on a path γ and K1 and K2 are
+    two complex constants, then
+                   Z                                Z              Z
+                     [K1 f1 (z) + K2 f2 (z)] dz = K1 f1 (z) dz + K2 f2 (z) dz.
+                   γ                                 γ                       γ
+
+
+ 2. Reversal path. Let −γ be the path γ with opposite orientation and let f be
+    continuous on γ. Then      Z              Z
+                                       f(z) dz = −           f(z) dz.
+                                  −γ                     γ
+
+
+ 3. Partitioning of path. Let γ = γ1 ∪ γ2 be the union of two paths, γ1 and γ2 ,
+    γ1 ∩ γ2 = ∅ and let f be continuous on γ. Then
+                   Z            Z                Z           Z
+                      f(z) dz =        f(z) dz =   f(z) dz +   f(z) dz.
+                       γ         γ1 ∪γ2              γ1                 γ2
+
+
+                                                                                         10 / 20
+Exercise
+Consider the counterclockwise oriented path γ = γ1 ∪ γ2 ∪ γ3 where
+
+                         γ1 is the line segment from 0 to 1 + i,
+                       γ2 is the line segment from 1 + i to 2i and
+                           γ3 is the line segment from 2i to 0.
+
+Compute the integral                        I
+                                       I=       z̄dz.
+                                            γ
+
+
+
+
+                                                                     11 / 20
+Figure: The path γ = γ1 ∪ γ2 ∪ γ3 .
+
+
+
+
+                                      12 / 20
+Solution
+We have that
+                    I                  I                          Z                 Z              Z
+               I=           z̄ dz =                     z̄ dz =         z̄ dz +          z̄ dz +          z̄ dz.
+                        γ              γ1 ∪γ2 ∪γ3                  γ1               γ2               γ3
+
+We define a parametrization zj (t) of γj , j ∈ {1, 2, 3} as z1 (t) = t + it, t ∈ [0, 1],
+z2 (t) = t + i(2 − t), t ∈ [0, 1] and z3 (t) = it, t ∈ [0, 2]. This means that ż1 (t) = 1 + i,
+ż2 (t) = 1 − i and ż3 (t) = i. So
+                    I              Z                Z              Z                Z 1
+               I=       z̄dz =             z̄dz +         z̄dz +           z̄dz =         (t − it)(1 + i)dt
+                    γ                 γ1            γ2                γ3            0
+                             Z 1                                                  Z 2
+                + (−1)             (t − i(2 − t))(1 − i)dt + (−1)                        (−it)i dt
+                              0                                                     0
+                = 1 + (1 + 2i) − 2 = 2i.
+
+Note: be careful about the orientation of the curve!!
+                                                                                                                   13 / 20
+Some remark on γ2 and γ3 :
+  • For γ2 , we can also parameterize it as
+
+                            z2 (t) = (1 − t) + i · (1 + t),        t ∈ [0, 1],
+
+    we have ż2 (t) = −1 + i. So
+                    Z          Z 1
+                       z̄ dz =     [(1 − t) − i · (1 + t)](−1 + i) dt = 1 + 2i.
+                     γ2             0
+
+
+  • For γ3 , we can also parameterize it as
+
+                                        z3 (t) = (2 − t)i,   t ∈ [0, 2],
+
+    we have ż3 (t) = −i. So
+                               Z              Z 2
+                                    z̄ dz =         (t − 2)i · (−i) dt = −2.
+                               γ3               0
+
+                                                                                  14 / 20
+Integration of analytic functions
+
+
+A simple closed path is a closed path that does not intersect or touch itself.
+
+
+
+
+                                                                                 15 / 20
+Definition
+A domain D is called simply connected if any simple closed curve in D encloses only
+points belonging to D.
+
+
+
+
+                                                                                      16 / 20
+Fundamental theorem of Calculus
+
+Theorem
+Let f(z) be an analytic function on a simply connected domain D. Then there exists an
+analytic function F(z) such that
+ 1. F′ (z) = f(z) on D,
+ 2. for any path γ in D with initial point z1 and final point z2 we have that
+                                  Z
+                                     f(z) dz = F(z2 ) − F(z1 ).
+                                   γ
+
+
+
+Remark: (Integral independence of the path for analytic function) This theorem
+means that if f(z) is analytic on a simply connected domain, the line integral depends only
+on the starting point z1 and on the endpoint z2 of γ.
+
+                                                                                          17 / 20
+Example
+Let A be the simply connected domain
+
+                              A = C \ {z ∈ C : Im z = 0, Re z ≤ 0}.
+       R     1
+Find       γ z dz, where γ is a path in A from z1 = −i to z2 = i.
+
+
+
+
+                                                                      18 / 20
+Solution: The function
+                                                1
+                                        f(z) =
+                                                z
+is analytic on A. So if γ is any path from z1 = −i to z2 = i, then
+                 Z
+                    1
+                       dz = Ln (i) − Ln (−i) = iArg (i) − iArg (−i) = πi.
+                  γ z
+
+
+
+
+                                                                            19 / 20
+Take home message
+
+
+
+Today what we have seen:
+  • The parametrization of a curve.
+  • Complex line integrals.
+  • Integration by parametrization.
+  • Integration of analytic functions.
+
+
+
+
+                                         20 / 20
+

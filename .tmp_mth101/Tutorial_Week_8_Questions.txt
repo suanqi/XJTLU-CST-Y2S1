@@ -1,0 +1,119 @@
+ MTH101:                 Tutorial 8
+
+
+Xi’an Jiaotong-Liverpool University, Suzhou
+
+
+
+
+                       MTH101:    Tutorial 8   1/8
+                                                    
+1. Use the time-shifting theorem to find f (t) if L f equals
+
+       54 (1 − e −2s )
+(1)                    ,
+      s 4 + 18s 2 + 81
+
+      3e −s + e −3s
+(2)                 ,
+         s 3 + 4s
+
+        e −3s     e −5s
+(3)            +         .
+      s 2 + π 2 (s + 2)2
+
+
+
+
+                                   MTH101:   Tutorial 8        2/8
+2. Find L f (t) or L−1 F (s) for the functions
+                         
+
+
+(1) cos2 (2t),
+
+(2) t cosh (kt),
+        3s + 4
+(3)                  ,
+      s 4 + k 2s 2
+      2(e −s − e −3s )
+(4)                    .
+          s2 − 4
+
+
+
+
+                                  MTH101:   Tutorial 8   3/8
+c06.qxd   10/28/10   6:33 PM     Page 225
+
+
+    3. Use the Laplace transform to find the current i(t) in the
+    RLC-circuit below, with the given data, assuming zero initial
+    current and charge.
+
+                     1. RShort
+               SEC. 6.4   = 4Ω,Impulses.
+                                  L = 1H,   C =Delta
+                                         Dirac’s     Function.
+                                                 0.05F ,       Partial Fractions
+                                 (
+               39. R ! 2v',
+                                   34e −t V if 0 < t < 4 ,
+                               ! 1 H, C ! 0.5 F, v(t) ! 1 kV if            40. R ! 2 ', L
+                          (t)L =
+                                   0t%2
+                   0 & t & 2 and 0 if          if t > 4 .                      if 0 & t &
+
+                                                                                30
+                                          C
+                                                                                20
+                                                                                10
+
+                                R                         L                        0
+                                                                                              2
+                                                                               –10
+                                                                               –20
+                                         v(t)
+
+                           R t Fig. 130. Problems 38–40                                      Fig
+    Hint: Li 0 + Ri + C1    0 i(τ )dτ = v (t).
+
+
+                                                MTH101:       Tutorial 8               4/8
+4. Use Laplace transformation to solve the initial value problem
+
+          y 00 + 0.04y = 0.02t 2 , y (0) = −25, y 0 (0) = 0.
+
+
+
+
+                                    MTH101:   Tutorial 8           5/8
+5. Use Laplace transformation to solve the initial value problem
+
+            y 00 + 3y 0 + 2y = r (t), y (0) = y 0 (0) = 0,
+               (
+                 1 if 0 < t < 1,
+where r (t) =
+                 0 if t > 1.
+
+
+
+
+                                     MTH101:   Tutorial 8          6/8
+6. Find the solution to the initial value problem
+
+        y 00 + 4y 0 + 5y = δ(t − 1),     y (0) = 0, y 0 (0) = 3.
+
+
+
+
+                                       MTH101:   Tutorial 8        7/8
+7. Find the solution to the initial value problem
+
+  y 00 + 3y 0 + 2y = 10 [sin t + δ(t − 1)] , y (0) = 1, y 0 (0) = −1.
+
+
+
+
+                                     MTH101:   Tutorial 8               8/8
+

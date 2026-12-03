@@ -1,0 +1,167 @@
+Tutorial 10
+   MTH101
+Question 1.
+Find the power series solution to
+
+                               xy 0 − 4y = k,   k constant
+
+
+
+
+                                                             1/8
+Question 1.
+Find the power series solution to xy 0 − 4y = k.
+Solution.
+The power series expansion of y (x) and y 0 (x) may be written as
+                                   ∞
+                                   X                            ∞
+                                                                X
+                         y (x) =         am x m ,   y 0 (x) =         mam x m−1 .
+                                   m=0                          m=0
+
+ Substituting this into the ODE, we
+find
+                               ∞
+                               X                      ∞
+                                                      X
+                           x         mam x m−1 − 4          am x m = k
+                               m=0                    m=0
+                            ∞
+                            X
+                     =⇒         (m − 4)am x m = k
+                            m=0
+                     =⇒ − 4a0 − 3a1 x − 2a2 x 2 − a3 x 3 + a5 x 5 · · · = k
+                              k
+                     =⇒ a0 = − , a1 = a2 = a3 = a5 = · · · = 0,
+                              4
+and a4 is undetermined. So, y (x) = − k4 + a4 x 4 .                                 2/8
+Question 2.
+Find the power series solution to
+
+                               (1 − x 2 )y 00 − 2xy 0 + 2y = 0.
+
+
+
+
+                                                                  3/8
+Question 2.
+Find the power series solution to (1 − x 2 )y 00 − 2xy 0 + 2y = 0.
+Solution.
+We write y (x), y 0 (x) and y 00 (x) as
+                ∞
+                X                         ∞
+                                          X                                   ∞
+                                                                              X
+                         m      0                       m−1        00
+      y (x) =         am x ,   y (x) =          mam x         ,   y (x) =           m(m − 1)am x m−2 .
+                m=0                       m=0                                 m=0
+
+Substituting this into the ODE, we find
+         ∞
+         X                           ∞
+                                     X                                  ∞
+                                                                        X                   ∞
+                                                                                            X
+               m(m − 1)am x m−2 −          m(m − 1)am x m − 2                 mam x m + 2         am x m = 0
+         m=0                         m=0                                m=0                 m=0
+         X∞                          X∞
+ =⇒            m(m − 1)am x m−2 +          [−m(m − 1) − 2m + 2]am x m = 0.
+         m=0                         m=0
+
+
+                                                                                                               4/8
+Question 2.
+Find the power series solution to (1 − x 2 )y 00 − 2xy 0 + 2y = 0.
+Solution (cont’d).
+Substituting n = m − 2 in the first term and factorizing the second term, we find
+                    ∞
+                    X                      ∞
+                                           X
+                      (n + 2)(n + 1)an+2 +   [−(m − 1)(m + 2)]am x m = 0
+                     n=0                       m=0
+                     X∞
+             =⇒            [(m + 2)(m + 1)am+2 − (m − 1)(m + 2)am ]x m = 0.
+                    m=0
+
+Therefore, we have
+
+                                       m − 1 a , if m 6= 1
+                                      
+                                                m
+                                am+2 = m + 1
+                                        0     if m = 1.
+                                      
+
+
+                                                                                    5/8
+Question 2.
+Find the power series solution to (1 − x 2 )y 00 − 2xy 0 + 2y = 0.
+Solution (cont’d).
+We conclude that
+                2k − 1       2k − 3                    1             1
+      a(2k)+2 =        a2k =        a2k−2 = · · · =        a2 = −        a0 ,
+                2k + 1       2k + 1                 2k + 1        2k + 1
+                  2k           2k − 2                    2
+    a(2k+1)+2 =        a2k+1 =        a2k−1 = · · · =        a3 = 0, k = 0, 1, 2, · · ·
+                2k + 2         2k + 2                 2k + 2
+where a1 is undetermined. So,
+                                                     ∞
+                                                                    !
+                                                     X x 2k+2
+                            y (x) = a1 x + a0   1−                      .
+                                                           2k + 1
+                                                     k=0
+
+
+
+
+                                                                                          6/8
+Question 3. We know that Legendre’s differential equation admits the general solution
+
+                                 y (x) = a0 y1 (x) + a1 y2 (x),
+
+where
+                     n(n + 1) 2 (n − 2)n(n + 1)(n + 3) 4
+        y1 (x) = 1 −          x +                      x − ···
+                        2                 4!
+                     (n − 1)(n + 2) 3 (n − 3)(n − 1)(n + 2)(n + 4) 5
+        y2 (x) = x −               x +                            x − ··· .
+                           3!                      5!
+Show that, in the case n = 1,
+
+                                    y2 (x) = P1 (x) = x,
+
+and
+                                                             
+                                            1           1+x
+                                y1 (x) = 1 − x ln                 .
+                                            2           1−x
+
+                                                                                        7/8
+                                                                                   
+Question 3. If n = 1, then y2 (x) = P1 (x) = x and y1 (x) = 1 − 12 x ln       1+x
+                                                                              1−x       .
+Solution.
+For n = 1, only the first term in y2 (x) survives, y2 (x) = x = P1 (x), and y1 (x) can be
+written as
+                                                                                
+                             1       1                         1      1
+           y1 (x) = 1 − x 2 − x 4 − x 6 + · · · = 1 − x x + x 3 + x 5 + · · · .
+                             3       5                         3      5
+Since
+                                         x2 x3 x4
+                     ln(1 ± x) = 0 ± x −     ±     −    ± ···
+                                          2     3     4
+                                                               x3 x5
+                                                                      
+                       1+x
+            =⇒    ln           = ln(1 + x) − ln(1 − x) = 2 x +   +   ···
+                       1−x                                     2   5
+                                                 
+                                      x     1+x
+                  =⇒ y1 (x) = 1 − ln                .
+                                      2     1−x
+One can check that this is actually a solution to Legendre’s differential equation, in the
+case n = 1.
+                                                                                             8/8
+

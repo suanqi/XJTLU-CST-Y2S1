@@ -1,0 +1,400 @@
+Tutorial 4
+  MTH101
+Question 1
+Calculate C z sinh(z 2 ) dz if C is any curve from 0 to πi/2.
+         R
+
+
+
+
+                                                                1 / 24
+Question 1 (solutions)
+Calculate C z sinh(z 2 ) dz if C is any curve from 0 to πi/2.
+         R
+
+Solution.
+The integrand is analytic in the whole complex plane C, so
+            I                             πi/2
+                       2         1       2         1
+                                                     cosh(−π 2 /4) − cosh 0
+                                                                           
+               z sinh(z ) dz =     cosh(z )      =
+             C                   2                 2
+                                       2 0
+                               1        π       1
+                             = cosh          − .
+                               2         4      2
+
+
+
+
+                                                                               2 / 24
+Question 2
+         H
+Calculate C (|z| + z) dz, where C is the unit circle with clockwise orientation.
+
+
+
+
+                                                                                   3 / 24
+Question 2 (solutions)
+         H
+Calculate C (|z| + z) dz, where C is the unit circle with clockwise orientation.
+Solution.
+Note that
+                     I                         I               I            I
+                          (|z| + z) dz =            |z| dz +       z dz =       |z| dz,
+                      C                        C               C            C
+
+because the integral of z around a closed path is zero. |z| is neither analytic in the
+interior nor on the boundary of the unit circle. Thus we need to use parametrization: Let
+
+                                    z(t) = e −it ,        t ∈ [0, 2π].
+
+Then z 0 (t) = −ie −it and
+                         I                Z 2π
+                               |z| dz =            (−ie −it ) dt = [e −it ]2π
+                                                                           0 = 0.
+                           C               0
+     H
+So   C (|z| + z) dz = 0.
+                                                                                            4 / 24
+Question 3
+                2
+Calculate C e −z dz, where C is the unit circle with counterclockwise orientation.
+         H
+
+
+
+
+                                                                                     5 / 24
+Question 3 (solutions)
+                2
+Calculate C e −z dz, where C is the unit circle with counterclockwise orientation.
+         H
+
+Solution.
+                  2
+The integrand e −z is analytic for all z, so by Cauchy’s integral theorem we have that
+                                      I
+                                              2
+                                          e −z dz = 0.
+                                      C
+
+
+
+
+                                                                                         6 / 24
+Question 4
+              1
+         H
+Calculate C 2z−1 dz, where C is the unit circle with counterclockwise orientation.
+
+
+
+
+                                                                                     7 / 24
+Question 4 (solutions)
+              1
+         H
+Calculate C 2z−1 dz, where C is the unit circle with counterclockwise orientation.
+Solution.
+The point 12 is enclosed by C . Let f (z) = 12 . Then by Cauchy’s integral formula we have
+that
+                       I                 I
+                             1               f (z)            1
+                                  dz =            1
+                                                    dz = 2πi · = πi.
+                        C 2z − 1          C z − 2             2
+
+
+
+
+                                                                                             8 / 24
+Question 5
+Calculate C 2z−1
+         H
+            z 2 −z
+                   dz, where C is the curve depicted in the figure below.
+
+
+
+
+                                                                            9 / 24
+Question 5 (solutions)
+Calculate C 2z−1
+         H
+            z 2 −z
+                   dz, where C is the curve depicted in the figure below.
+Solution.
+Using partial fractions, we may write
+                         2z − 1  A    B    (A + B)z − A
+                          2
+                                = +      =              ,
+                         z −z    z  z −1     z(z − 1)
+where A and B are constants , so A + B = 2 and −A = −1, giving A = 1 and B = 1.
+Hence
+                                  2z − 1  1    1
+                                   2
+                                         = +      .
+                                  z −z    z  z −1
+So by Cauchy’s integral formula
+                 2z − 1
+             I                 I         I
+                                  1           1
+                   2−z
+                          dz =      dz +          dz = 2πi + 2πi = 4πi.
+               C z              C z       C z − 1
+
+                                                                                  10 / 24
+Question 6
+Calculate C z 21+4 dz, where C is given by the equation 4x 2 + (y − 2)2 = 4 and has
+          H
+
+counterclockwise orientation.
+
+
+
+
+                                                                                      11 / 24
+Question 6 (solutions)
+Calculate C z 21+4 dz, where C is given by the equation 4x 2 + (y − 2)2 = 4 and has
+          H
+
+counterclockwise orientation.
+Solution.
+                                                                        √               √
+The contour C is an ellipse with center (0, 2) and focal points (2 − 3)i and (2 + 3)i.
+The given integrand is not analytic for any z for which z 2 + 4 = 0, so for z = ±2i. Note
+that the real part of ±2i is zero and that neither (x, y ) = (0, 2), nor (x, y ) = (0, −2) lie
+on the curve given by 4x 2 + (y − 2)2 = 4, but that (0, 2) lies within the region enclosed
+                                                           1
+by the curve given by 4x 2 + (y − 2)2 = 4. Let f (z) = z+2i    and z0 = 2i. Then by
+Cauchy’s integral formula we have that
+                   I             I
+                         dz          f (z)                         1     π
+                        2
+                              =            dz = 2πif (z0 ) = 2πi = .
+                     C z +4       C z − z0                         4i    2
+
+
+
+                                                                                                 12 / 24
+Question 7
+                     2
+                  ez
+          H
+Calculate C z 2 (z−1−i) dz, where C2 = {z ∈ C| |z| = 2} and has counterclockwise
+orientation, C1 {z ∈ C| |z| = 1} and has clockwise orientation and C = C1 ∪ C2 .
+
+
+
+
+                                                                                   13 / 24
+Question 7 (solutions)
+                     2
+                  ez
+          H
+Calculate C z 2 (z−1−i) dz, where C2 = {z ∈ C| |z| = 2} and has counterclockwise
+orientation, C1 {z ∈ C| |z| = 1} and has clockwise orientation and C = C1 ∪ C2 .
+Solution.
+Note that the integrand is analytic for any z for which z 2 (z − 1 − i) 6= 0 and that
+z 2 (z − 1 − i) = 0 ⇐⇒ z = 0 or z = 1 + i. Additionally, note that of these two points
+                                                                          z2
+only z = 1 + i lies in the region enclosed by C1 and C2 . Let f (z) = ez 2 . Then by
+Cauchy’s integral formula we have that
+                           2                                        2
+                          ez                                e (1+i)
+                I
+                     2 (z − 1 − i)
+                                   dz = 2πif (1 + i) = 2πi          2
+                                                                      = πe 2i .
+                 C z                                       (1  + i)
+
+
+
+
+                                                                                         14 / 24
+Question 8
+Calculate C tanz 2πz dz, where C is the ellipse given by the equation 16x 2 + y 2 = 1 with
+          H
+
+clockwise orientation.
+
+
+
+
+                                                                                             15 / 24
+Question 8 (solutions)
+Calculate C tanz 2πz dz, where C is the ellipse given by the equation 16x 2 + y 2 = 1 with
+          H
+
+clockwise orientation.
+Solution.
+Note that
+                                    tan πz   sin πz
+                                        2
+                                           = 2
+                                      z     z cos πz
+is not analytic at the points 0 and ±(2n + 1)/2, n ∈ Z, but all these points, except for 0,
+lie outside of the region enclosed by C . Let f (z) = tan πz. Then f 0 (z) = π sec2 πz and
+by Cauchy’s integral formula for derivatives we get
+                     I
+                        tan πz
+                                dz = −2πif 0 (0) = −2πi · π · 1 = −2π 2 i.
+                      C   z2
+
+
+                                                                                             16 / 24
+Question 9
+Calculate
+                                                 √
+                                      2z 2 − iz + 3
+                                 I
+                                                     dz
+                                  γR (z + 3)(2z − 3)
+
+for R = 1 and for 2 < R < 3, where γR is the circle with radius R, center c = − 23 and
+has counterclockwise orientation (see figure below).
+
+
+
+
+                                                                                         17 / 24
+Question 9 (solutions)
+Calculate
+                                                   √
+                                        2z 2 − iz + 3
+                                  I
+                                                       dz
+                                    γR (z + 3)(2z − 3)
+
+for R = 1 and for 2 < R < 3, where γR is the circle with radius R, center c = − 23 and
+has counterclockwise orientation (see figure below).
+Solution.
+Note that
+                                                      √
+                                           2z 2 − iz + 3
+                                  g (z) =
+                                          (z + 3)(2z − 3)
+is analytic as long as z 6= z1 = −3 and z 6= z2 = 32 . If R = 1, then z1 and z2 lie outside of
+the region enclosed by γR so by Cauchy’s integral theorem, we have
+                                          √
+                               2z 2 − iz + 3
+                          I                         I
+                                              dz =       g (z) dz = 0.
+                           γR (z + 3)(2z − 3)         γR
+
+                                                                                             18 / 24
+Continued
+
+If 2 < R2 < 3, then z1 = −3 lies in the interior of γR and z2 = 23 does not.
+             2
+                   √
+               −iz+ 3
+Let f (z) = 2z 2z−3   . Then by Cauchy’s integral formula
+                                      √
+                           2z 2 − iz + 3
+                   I                            I
+                                                     f (z)
+                                           dz =            dz = 2πif (z1 )
+                       γR (z +  3)(2z − 3)       R2 z − z1
+                                                                 √
+                                                      (18 + 3i + 3)
+                                              = −2πi
+                                                             9
+                                                               √ !
+                                                2             2 3
+                                              = π−i 4+             π.
+                                                3              9
+
+
+
+
+                                                                               19 / 24
+Question 10
+                  cos2 z
+          H
+Calculate γ (e z −1)(z−πi) dz, where γ = {z ∈ C| |z − πi| = 2} and has counterclockwise
+orientation.
+
+
+
+
+                                                                                          20 / 24
+Question 10 (solutions)
+                  cos2 z
+          H
+Calculate γ (e z −1)(z−πi) dz, where γ = {z ∈ C| |z − πi| = 2} and has counterclockwise
+orientation.
+Solution.
+                        2
+The function f (z) = cos   z
+                      e z −1 is not analytic for any z = 2nπi, n ∈ Z. As πi lies in the
+interior of γ and the points {2nπi, n = 0, ±1, ±2, · · · } do not, we have by Cauchy’s
+integral formula that
+
+                       cos2 z
+               I                           I
+                                               f (z)
+                    z
+                                     dz =             dz = 2πif (z0 ) = 2πif (πi)
+                γ (e − 1)(z − πi)           γ z − z0
+                                              cos2 (πi)
+                                      = 2πi             = −πi cosh2 (π),
+                                               e πi − 1
+
+where we have used cos(iz) = cosh z and e πi = −1.
+
+                                                                                          21 / 24
+Question 11
+                 sinh z
+                         dz, where γ is the curve given by the equation (x − 1)2 + y 2 = 4
+          H
+Calculate γ z 2 (z+2−3i)
+and has clockwise orientation.
+
+
+
+
+                                                                                             22 / 24
+Question 11 (solutions)
+                 sinh z
+                         dz, where γ is the curve given by the equation (x − 1)2 + y 2 = 4
+          H
+Calculate γ z 2 (z+2−3i)
+and has clockwise orientation.
+Solution.
+Note that the function
+                                                   sinh z
+                                       f (z) =              ,
+                                                 z + 2 − 3i
+is analytic for any z 6= z1 = −2 + 3i, that the point z0 = 0 lies in the interior of γ and
+that z1 = −2 + 3i lies in the exterior of γ as depicted in the figure on the previous slide.
+As
+                                       (z + 2 − 3i) cosh z − sinh z
+                           f 0 (z) =                                ,
+                                              (z + 2 − 3i)2
+
+we now have by Cauchy’s integral formula for derivatives that
+                                                                                               23 / 24
+Continued
+
+
+
+             I                           I
+                     sinh z                  f (z)
+                  2
+                                dz = −              n+1
+                                                        dz = −2πi · f 0 (0)
+               γ z (z + 2 − 3i)        −γ (z − z0 )
+                                      2πi       6         4
+                                  =−        = π − i π,
+                                     2 − 3i    13        13
+with z0 = 0, n = 1 and −γ the curve γ with counterclockwise orientation.
+
+
+
+
+                                                                              24 / 24
+

@@ -638,23 +638,23 @@ void task2()
 ## 五、全 Lab 指令速查 + 报错速查 Quick Reference
 
 ### 5.1 本 Lab 用到的指令一览
-| 指令 | 作用 |
-|---|---|
-| `lea reg, 名字` | 取**地址**（给 printf/scanf_s 用） |
-| `mov reg, [esi]` / `mov [ebx], eax` | 内存 ←→ 寄存器（方括号 = 读写地址指向处） |
-| `push/pop` | 压栈/弹栈（ESP ∓ 4） |
-| `cmp a, b` | 减 b 留标志；配合 `je/jg/jge/jl/jle`（有符号）/ `ja/jb`（无符号） |
-| `test a, b` | 与运算留标志（测某位是否为 1：`test edx, 1` + `jnz`） |
-| `jmp/jcc` | 跳转；`jns/jnz/jnc` 看 SF/ZF/CF |
-| `xor eax, eax` | 寄存器清零（惯用法） |
-| `inc/dec` | 加一/减一（**不改 CF**；可直接操作内存 `inc attempts`） |
-| `neg` | 取负（补码取反+1） |
-| `xchg a, b` | 一条指令交换两操作数 |
-| `shr/sar/shl` | 逻辑右移（补 0）/ 算术右移（补符号）/ 左移（=×2）；次数可为立即数或 **CL** |
-| `loop 标号` | dec ecx + 非零跳回（**不改标志**；短跳转；ECX=0 会 wrap） |
-| `call` / `add esp, n` | 调用 / __cdecl 调用方清栈（n = 4×参数个数） |
-| `idiv` | 有符号除法（先 `cdq`；EAX=商 EDX=余） |
-| `adc ebx, 0` | 带进位加（Lab 2 的无分支进阶） |
+| 指令                                  | 作用                                               |
+| ----------------------------------- | ------------------------------------------------ |
+| `lea reg, 名字`                       | 取**地址**（给 printf/scanf_s 用）                      |
+| `mov reg, [esi]` / `mov [ebx], eax` | 内存 ←→ 寄存器（方括号 = 读写地址指向处）                         |
+| `push/pop`                          | 压栈/弹栈（ESP ∓ 4）                                   |
+| `cmp a, b`                          | 减 b 留标志；配合 `je/jg/jge/jl/jle`（有符号）/ `ja/jb`（无符号） |
+| `test a, b`                         | 与运算留标志（测某位是否为 1：`test edx, 1` + `jnz`）           |
+| `jmp/jcc`                           | 跳转；`jns/jnz/jnc` 看 SF/ZF/CF                      |
+| `xor eax, eax`                      | 寄存器清零（惯用法）                                       |
+| `inc/dec`                           | 加一/减一（**不改 CF**；可直接操作内存 `inc attempts`）          |
+| `neg`                               | 取负（补码取反+1）                                       |
+| `xchg a, b`                         | 一条指令交换两操作数                                       |
+| `shr/sar/shl`                       | 逻辑右移（补 0）/ 算术右移（补符号）/ 左移（=×2）；次数可为立即数或 **CL**    |
+| `loop 标号`                           | dec ecx + 非零跳回（**不改标志**；短跳转；ECX=0 会 wrap）        |
+| `call` / `add esp, n`               | 调用 / __cdecl 调用方清栈（n = 4×参数个数）                   |
+| `idiv`                              | 有符号除法（先 `cdq`；EAX=商 EDX=余）                       |
+| `adc ebx, 0`                        | 带进位加（Lab 2 的无分支进阶）                               |
 
 ### 5.2 报错/症状速查（背下来能救急）
 | 症状 | 原因 |

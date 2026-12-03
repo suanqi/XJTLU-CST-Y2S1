@@ -1,0 +1,326 @@
+Classification of singularities
+         MTH101: Lecture 11
+Last lecture
+
+
+
+
+Last lecture we have seen:
+  • Laurent series.
+
+
+
+
+                             1 / 20
+Overview
+
+
+1. Singularities
+
+2. Classification of singularities
+
+3. Zeroes of analytic functions
+
+
+
+
+                                     2 / 20
+Singularities
+
+
+Definition
+We say the function f(z) is singular or has a singularity at z = z0 , if the function f is not
+analytic (or not defined) at z0 , but in any neighborhood of z0 there exist points at which f
+is analytic.
+
+The point z0 is called an isolated singularity if for some δ > 0 the function f is analytic
+on {z ∈ C|0 < |z − z0 | < δ}.
+
+
+
+
+                                                                                                 3 / 20
+Example
+The function
+                                                 1
+                                     f(z) =
+                                              z(3 − z)
+is analytic on C \ {0, 3}. The points 0 and 3 are isolated singularities.
+
+
+
+
+                                                                            4 / 20
+Example
+The function
+                                      f(z) = Ln z
+is analytic on C \ {z ∈ C : y = 0, x ≤ 0}. The function f does not have any isolated
+singularities.
+
+
+
+
+                                                                                       5 / 20
+Classification of isolated singularities
+
+Note: Isolated singularities of f(z) at z − z0 can be classified by the Laurent series.
+
+Let f(z) be a function with an isolated singularity at z0 ∈ C. Let
+                                   ∞
+                                   ∑                       ∞
+                                                           ∑        bn
+                          f(z) =         an (z − z0 )n +
+                                                                 (z − z0 )n
+                                   n=0                     n=1
+
+be the Laurent series of f(z), on the annulus
+
+                                {z ∈ C : 0 < |z − z0 | < R}.
+
+
+
+
+                                                                                          6 / 20
+• If the principal part of the Laurent series of f(z) has finitely many terms, i.e.
+
+                    b1      b2                 bm
+                        +           + ··· +            ,      with bm ̸= 0,
+                  z − z0 (z − z0 )2         (z − z0 )m
+
+  then the isolated singularity z0 is called a pole of order m.
+• In particular, if m = 1, then z0 is called a simple pole.
+• If the principal part of the Laurent series of f(z) has infinitely many nonzero terms,
+  then z0 is called an isolated essential singularity.
+• If the principal part of the Laurent series of f(z) has no terms, then z0 is called a
+  removable singularity.
+
+
+
+
+                                                                                           7 / 20
+Example
+Classify the singularity z = 2 of the function
+                                                  1
+                                     f(z) =             .
+                                              z(z − 2)2
+
+
+
+
+                                                            8 / 20
+Solution
+The function f(z) has two isolated singularities, 0 and 2, and admits a Laurent series
+with center z0 = 2 on the annulus
+
+                                {z ∈ C|0 < |z − 2| < 2}.
+
+We need to write the Laurent series and study its principal part. We use the geometric
+series and write f as a function of z − 2 for z ̸= 0, 2 :
+                                                                     (        )
+                         1            1         1            1     1      1
+             f(z) =            =                       =
+                     z(z − 2)2    (z − 2)2 z − 2 + 2      (z − 2)2 2 1 + z−22
+                                [             ]                 ∞  (        )
+                     1     1           1            1     1    ∑       z−2 n
+                  =                              =                   −
+                     2 (z − 2)2 1 − (− z−22 )
+                                                    2 (z − 2)2          2
+                                                               n=0
+                               ∞
+                              ∑ (−1)n               ∞
+                                                  ∑ (−1)n
+                   1    1                     n
+                 =                    (z − 2)   =         (z − 2)n−2 .
+                   2 (z − 2)2     2n                 2n+1
+                              n=0                  n=0
+
+
+                                                                                         9 / 20
+So
+                                        ∞
+                                        ∑ (−1)n
+                               f(z) =                (z − 2)n−2
+                                              2n+1
+                                        n=0
+
+and the series converges for | − z−2
+                                  2 | < 1 and z ̸= 0, so on the annulus
+{z ∈ C|0 < |z − 2| < 2}.
+The principal part of the Laurent series is
+                                1            1
+                                  (z − 2)−2 − (z − 2)−1 .
+                                2            4
+The principal part has finitely many terms (only two terms), so the singularity z = 2 is a
+pole of order 2.
+
+
+
+
+                                                                                         10 / 20
+Example
+Classify the singularity z = 0 of the function
+                                                  1
+                                        f(z) = sin .
+                                                  z
+
+
+
+
+                                                       11 / 20
+Solution
+The function f(z) has only one isolated singularity for z0 = 0, so it admits a Laurent
+series on the annulus
+                                 {z ∈ C|0 < |z| < +∞}.
+Recall that the Taylor series of sin(z) with center z0 = 0 is
+                                ∞
+                                ∑   (−1)n 2n+1
+                        sin z =             z  ,       for all z ∈ C.
+                                  (2n + 1)!
+                                 n=0
+
+So replacing z with 1z for z ̸= 0 in this equation we get
+                                  ∞
+                              1 ∑ (−1)n       1
+                        sin     =                 ,     for all z ̸= 0.
+                              z   (2n + 1)! z2n+1
+                                 n=0
+
+The principal part of this Laurent series has infinitely many terms, so z = 0 is an
+essential singularity.
+                                                                                         12 / 20
+Example
+Classify the singularity z = 0 of the function
+                                                 sin z
+                                        f(z) =         .
+                                                   z
+
+
+
+
+                                                           13 / 20
+Solution
+We know that
+                                 ∞
+                                 ∑   (−1)n 2n+1
+                       sin z =               z  ,    for all z ∈ C,
+                                   (2n + 1)!
+                                 n=0
+so
+                                 ∞
+                      sin z ∑ (−1)n 2n
+                           =           z ,        for all z ∈ C\{0}.
+                        z    (2n + 1)!
+                              n=0
+
+The principal part of this series has no terms, so z = 0 is a removable singularity.
+
+
+
+
+                                                                                       14 / 20
+Zeros of analytic functions
+Definition
+Let f(z) be an analytic function on an open disk {z ∈ C||z − z0 | < R}. We say that z0 is a
+zero of order n if
+
+                  f(z0 ) = f′ (z0 ) = ... = f(n−1) (z0 ) = 0,        and f(n) (z0 ) ̸= 0.
+
+
+
+Remark
+If z0 is a zero of order n of f(z), then its Taylor series is given by
+                                ∞
+                                ∑                       ∞ (k)
+                                                        ∑ f (z0 )
+                       f(z) =         ak (z − z0 )k =                  (z − z0 )k ,
+                                                                k!
+                                k=n                     k=n
+
+where an ̸= 0.
+                                                                                            15 / 20
+Example
+The function f(z) = (z − 2)3 has a zero of order 3 at z0 = 2 :
+
+                       f′ (z) = 3(z − 2)2 ,   f′′ (z) = 6(z − 2),    f′′′ (z) = 6,
+
+so
+                            f(2) = f′ (2) = f′′ (2) = 0,   f′′′ (2) = 6 ̸= 0.
+
+
+Other examples:
+  • The function 1 + z2 has simple zeros at ±i.
+     • The function (1 − z4 )2 has second-order zeros at ±1 and ±i.
+     • The function ez has no zeros.
+     • The function sin z = 2i1 (eiz − e−iz ) has simple zeros at 0, ±π, ±2π, · · ·
+     • The function sin2 z has second-order zeros.
+
+                                                                                      16 / 20
+Theorem
+If a function g(z) is analytic at z0 and has a zero of order n at z0 and if a function h(z)
+is analytic at z0 and h(z0 ) ̸= 0, then the function
+
+                                                 h(z)
+                                        f(z) =
+                                                 g(z)
+
+has a pole of order n at z0 .
+
+
+
+
+                                                                                              17 / 20
+Theorem
+If a function g(z) is analytic at z0 and has a zero of order n at z0 and if a function h(z)
+is analytic at z0 and h(z0 ) ̸= 0, then the function
+
+                                                   h(z)
+                                          f(z) =
+                                                   g(z)
+
+has a pole of order n at z0 .
+proof.
+Note that z0 is a zero of order g(z), then in a neighborhood of z0 , we have
+                                     g(z) = (z − z0 )n ℓ(z),
+where ℓ(z) is analytic at z0 and ℓ(z0 ) ̸= 0. Then
+                                    m(z)                         h(z)
+                         f(z) =              ,   where m(z) =         ,
+                                  (z − z0 )n                     ℓ(z)
+                                                 ∑∞                k
+here m(z0 ) ̸= 0, m(z) is analytic, so m(z) =      k=0 an (z − z0 ) , then z0 is a pole of order n
+for f(z).
+                                                                                                 18 / 20
+Example
+                       z
+The function f(z) = (z−1)3 has an isolated singularity at z = 1. Let
+
+
+
+                               h(z)
+                      f(z) =        ,   with h(z) = z, g(z) = (z − 1)3 .
+                               g(z)
+
+The functions h(z) and g(z) are analytic at z = 1, h(1) = 1 ̸= 0 and g(z) has a zero of
+order 3 at z = 1, since
+
+                         g(1) = g′ (1) = g′′ (1) = 0,    g′′′ (1) ̸= 0.
+
+So f(z) has a pole of order 3 at z0 = 1.
+
+
+
+
+                                                                                          19 / 20
+Take home message
+
+
+
+Today what we have seen:
+  • Singularities.
+  • Classification of singularities.
+  • Zeroes of analytic functions.
+
+
+
+
+                                       20 / 20
+

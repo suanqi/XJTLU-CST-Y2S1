@@ -1,0 +1,426 @@
+Tutorial 7
+  MTH101
+Let f(t) be a continuous function that is defined for all t ≥ 0 and let L[f] be its Laplace
+transform. How many continuous functions g(t), defined for all t ≥ 0, exist, such that
+L[f] = L[g]?
+ A. Infinitely many.
+ B. The number of functions g varies depending on f.
+ C. There is only one such g.
+ D. There is at least one such function g besides f.
+ E. There are two such functions g and they are linearly independent.
+
+
+
+
+                                                                                              1 / 28
+Let f(t) be a continuous function that is defined for all t ≥ 0 and let L[f] be its Laplace
+transform. How many continuous functions g(t), defined for all t ≥ 0, exist, such that
+L[f] = L[g]?
+ A. Infinitely many.
+ B. The number of functions g varies depending on f.
+ C. There is only one such g.
+ D. There is at least one such function g besides f.
+ E. There are two such functions g and they are linearly independent.
+
+
+
+
+                                                                                              2 / 28
+Let f(t) be a continuous function that is defined for all t ≥ 0 and let L[f] be its Laplace
+transform. How many continuous functions g(t), defined for all t ≥ 0, exist, such that
+L[f] = L[g]?
+ A. Infinitely many.
+ B. The number of functions g varies depending on f.
+ C. There is only one such g.
+ D. There is at least one such function g besides f.
+ E. There are two such functions g and they are linearly independent.
+                                 If L[f] = L[g], then f = g.
+
+
+
+
+                                                                                              3 / 28
+Question 1
+Find the Laplace transform of the following functions.
+(1) e−t sinh(4t),
+
+
+
+                                  (2)
+(3)
+
+                                 cos(at) − cos(bt)
+                                                   ,     a2 ̸= b2
+                                      b2 − a2
+
+
+(4)
+
+                    5[1 − cos(2t − 4)]u(t − 2) + [1 − cos(3t − 9)]u(t − 3)
+
+
+                                                                             4 / 28
+Question 1
+
+(1) Transform e−t sinh(4t).
+
+
+
+
+                              5 / 28
+Question 1
+(1) Transform e−t sinh(4t).
+Solution.
+Note that
+                                                4t      
+                      −t                  −t    e − e−4t     e3t e−5t
+                    e      sinh(4t) = e                    =    −     .
+                                                    2         2   2
+From Table 6.1 we know that
+                                     1          1
+                       L e−t sinh(4t) = L[e3t ] − L[e−5t ]
+                                        2        2       
+                                        1     1         1
+                                      =           −
+                                        2 s−3 s+5
+                                              4
+                                      =               ,
+                                        (s + 1)2 − 16
+Or, we can use the s-Shifting theorem,
+                                    L[eαt f(t)] = F(s − α)
+for α = −1 and f(t) = sinh(4t).                                           6 / 28
+Question 1
+(2) Transform the graphically given function f(t).
+
+
+
+
+                                                     7 / 28
+Question 1
+(2) Transform the graphically given function f(t).
+Solution.
+
+                                           
+                                           
+                                           t           for 0 ≤ t < 1,
+                                     f(t) = 1           for 1 ≤ t < 2,
+                                           
+                                           
+                                             0          for 2 ≤ t.
+ Therefore,
+                              Z 1                 Z 2                     Z ∞
+                     F(s) =         e−st t dt +       e−st · 1 dt +             e−st · 0 dt
+                               0                    1                     2
+                                                    Z          !
+                                                        1                         2
+                               1                   1 −st
+                         =−           te−st |10 −    e      e−st dt
+                                                            +0        −
+                               s        0          s     1
+                                                           
+                            1          1 −st 1 
+                         = − e−s − 0 +    e |0 + e−2s − e−s
+                            s          s
+                               e−2s   1 − e−s
+                         =−         +         .
+                                s        s2                                                   8 / 28
+Question 1
+
+(3) Transform cos(at)−cos(bt)
+                   b2 −a2
+                              ,   a2 ̸= b2 .
+
+
+
+
+                                               9 / 28
+Question 1
+
+(3) Transform cos(at)−cos(bt)
+                   b2 −a2
+                              ,       a2 ̸= b2 .
+
+Solution.
+
+
+                                              s         s
+                       cos(at) − cos(bt)     s2 +a2
+                                                     − s2 +b 2           s
+               L                           =                   = 2                  .
+                            b2 − a2               b2 − a2       (s + a2 )(s2 + b2 )
+
+
+
+
+                                                                                        10 / 28
+Question 1
+
+(4) Transform
+
+                5[1 − cos(2t − 4)]u(t − 2) + [1 − cos(3t − 9)]u(t − 3)
+
+
+
+
+                                                                         11 / 28
+Question 1
+(4) Transform
+                    5[1 − cos(2t − 4)]u(t − 2) + [1 − cos(3t − 9)]u(t − 3)
+
+
+Solution.
+Using the time-shifting theorem and the formula
+                                                     ω2
+                              L[1 − cos(ωt)] =                ,
+                                                 s(s2 + ω 2 )
+we see that
+                L[5(1 − cos(2t − 4))u(t − 2) + (1 − cos(3t − 9))u(t − 3)]
+                = 5e−2s L[1 − cos(2t)] + e−3s L[1 − cos(3t)]
+                      20e−2s      9e−3s
+                =             +
+                    s (s2 + 4) s (s2 + 9)
+                                                                             12 / 28
+Question 2
+Given F(s) = L[f], find f(t) for the functions
+(1)
+                                             4s + 32
+                                                     ,
+                                             s2 − 16
+
+
+(2)
+                                                 4
+                                                         ,
+                                           s2 − 2s − 3
+
+
+(3)
+                                               4s
+                                           s2 − 2s − 3
+
+                                                             13 / 28
+Question 2
+
+(1) Find f(t), if L[f] = 4s+32
+                         s2 −16
+                                .
+
+
+
+
+                                    14 / 28
+Question 2
+
+(1) Find f(t), if L[f] = 4s+32
+                         s2 −16
+                                .
+
+Solution.
+Note that
+                                    4s + 32      s        4
+                           F[s] =           =4 2     +8 2     ,
+                                    s − 16
+                                     2        s −4 2   s − 42
+so that, according to Table 6.1,
+
+                          f(t) = 4 cosh 4t + 8 sinh 4t = 6e4t − 2e−4t .
+
+
+
+
+                                                                          15 / 28
+Question 2
+                             4
+(2) Find f(t), if L[f] = s2 −2s−3 .
+
+
+
+
+                                      16 / 28
+Question 2
+                             4
+(2) Find f(t), if L[f] = s2 −2s−3 .
+Solution.
+We can write
+                                4              4
+                                       =              = 2G(s − 1),
+                           s2 − 2s − 3   (s − 1)2 − 4
+where
+                                                    2
+                                        G(s) =            ,
+                                                 s2 − 4
+which, by Table 6.1, has the inverse transform
+                                         g(t) = sinh 2t.
+Now, the s-Shifting theorem L[eαt g(t)] = G(s − α) yields L[2et g(t)] = 2G(s − 1). Thus,
+the inverse transform is
+                                 f(t) = 2et sinh 2t = e3t − e−t .
+
+                                                                                           17 / 28
+Question 2
+                             4s
+(3) Find f(t), if L[f] = s2 −2s−3 .
+
+
+
+
+                                      18 / 28
+Question 2
+                             4s
+(3) Find f(t), if L[f] = s2 −2s−3 .
+
+Solution.
+We can write
+                  4s        4(s − 1) + 4        s−1                2
+                          =              =4               +2               .
+              s2 − 2s − 3   (s − 1)2 − 4    (s − 1)2 − 22    (s − 1)2 − 22
+
+Thus,
+
+                       f(t) = et [4 cosh(2t) + 2 sinh(2t)] = 3e3t + e−t ,
+
+where we used s-shifts, and the fact that
+                                                                    
+                       s                                          2
+            L−1 2            = cosh(2t) and          L−1                 = sinh(2t).
+                   s − 22                                      s2 − 22
+
+                                                                                       19 / 28
+Question 3
+Find the inverse transform of the functions
+(1)
+                                          1
+                                                   ,        a ̸= b
+                                    (s + a)(s + b)
+
+(2)
+                                           s
+                                                   ,        a ̸= b,
+                                    (s + a)(s + b)
+
+(3)
+                                          1
+                                                        ,    a2 ̸= b2 ,
+                                 (s2 + a2 )(s2 + b2 )
+
+(4)
+                                          s2
+                                                      ,      a2 ̸= b2 .
+                                 (s2 + a2 )(s2 + b2 )
+                                                                          20 / 28
+Question 3
+
+(1) Find L−1 [F(s)], if F(s) = (s+a)(s+b)
+                                   1
+                                          ,   a ̸= b.
+
+
+
+
+                                                        21 / 28
+Question 3
+
+(1) Find L−1 [F(s)], if F(s) = (s+a)(s+b)
+                                   1
+                                          ,   a ̸= b.
+
+Solution.
+Note that
+                                             "         #
+                                                  1    1
+                               1                            e−at − e−bt
+               L−1                        = L−1 b−a + a−b =             .
+                         (s + a)(s + b)          s+a s+b       b−a
+
+
+
+
+                                                                            22 / 28
+Question 3
+
+(2) Find L−1 [F(s)], if F(s) = (s+a)(s+b)
+                                    s
+                                          ,   a ̸= b.
+
+
+
+
+                                                        23 / 28
+Question 3
+
+(2) Find L−1 [F(s)], if F(s) = (s+a)(s+b)
+                                    s
+                                          ,   a ̸= b.
+
+Solution.
+
+
+                                           "         #
+                                                a   −b
+                              s                           ae−at − be−bt
+             L−1                        = L−1 a−b + a−b =               .
+                       (s + a)(s + b)          s+a s+b        a−b
+
+
+
+
+                                                                            24 / 28
+Question 3
+                 1
+(3) Find (s2 +a2 )(s 2 +b2 ) ,   a2 ̸= b2 .
+
+
+
+
+                                              25 / 28
+Question 3
+                 1
+(3) Find (s2 +a2 )(s 2 +b2 ) ,       a2 ̸= b2 .
+
+Solution.
+
+
+                                                            " 1              1
+                                                                                   #
+                         −1                1               −1   b2 −a2      a2 −b2
+                     L                                   =L              +
+                                  (s2 + a2 )(s2 + b2 )         s2 + a2 s2 + b2
+                                                                                  
+                                                             1      sin bt sin at
+                                                         = 2               −         .
+                                                          a − b2       b         a
+
+
+
+
+                                                                                         26 / 28
+Question 3
+                     2
+(4) Find (s2 +a2 s)(s2 +b2 ) ,   a2 ̸= b2 .
+
+
+
+
+                                              27 / 28
+Question 3
+                     2
+(4) Find (s2 +a2 s)(s2 +b2 ) ,    a2 ̸= b2 .
+
+Solution.
+
+
+                                                         " a2          b2
+                                                                              #
+                                        s2
+                                                      = L−1 2a −b 2 − 2a −b 2
+                                                              2  2      2   2
+                     L−1
+                               (s2 + a2 )(s2 + b2 )         s +a     s +b
+                                                         1
+                                                   =             (a sin at − b sin bt) .
+                                                       a2 − b2
+
+
+
+
+                                                                                           28 / 28
+

@@ -1,0 +1,70 @@
+MTH101:                 Tutorial 12
+
+
+Xi’an Jiaotong-Liverpool University, Suzhou
+
+
+
+
+                       MTH101:    Tutorial 11   1/6
+1. Find the general solution to the Bessel equation
+                                        
+                   2 00      0     2   1
+                 x y + xy + x −            y = 0
+                                       9
+
+in terms of Jν and J−ν , or indicate that this is not possible.
+
+
+
+
+                                     MTH101:   Tutorial 11        2/6
+                                 √ √
+2. Use the substitution y = 2u x, x = z to find the general
+solution of the differential equation
+                                       
+                       2 00       3   x
+                      x y +         +     y = 0
+                                 16 4
+
+in terms of Jν and Yν . Can the general solution be expressed in
+terms of Jν and J−ν instead of Jν and Yν ?
+
+
+
+
+                                   MTH101:   Tutorial 11           3/6
+3. Use the substitution y = u/x 2 to find the general solution of
+the differential equation
+
+                       xy 00 + 5y 0 + xy = 0
+
+in terms of Jν and Yν . Can the general solution be expressed in
+terms of Jν and J−ν instead of Jν and Yν ?
+
+
+
+
+                                    MTH101:    Tutorial 11          4/6
+                                √         3
+4. Use the substitution y = u x, z = 32 x 2 to find the general
+solution of the differential equation
+
+                           y 00 + xy = 0
+
+in terms of Jν and Yν . Can the general solution be expressed in
+terms of Jν and J−ν instead of Jν and Yν ?
+
+
+
+
+                                   MTH101:   Tutorial 11           5/6
+5. Find the eigenvalues and eigenfunctions of
+
+         y 00 + λy = 0,    y (0) = y (1),    y 0 (0) = y 0 (1).
+
+
+
+
+                                   MTH101:   Tutorial 11          6/6
+

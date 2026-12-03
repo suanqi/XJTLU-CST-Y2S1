@@ -1,0 +1,521 @@
+Polar Form of Complex Numbers. Powers
+               and Roots
+             MTH101: Lecture 2
+Last lecture
+
+
+ • The imaginary unit.
+ • The complex numbers.
+ • The algebraic representation of a complex number.
+ • Operations.
+ • The geometric representation of a complex number.
+ • The complex conjugate.
+
+
+
+
+                                                       1 / 40
+Overview
+
+1. The modulus of a complex number
+2. The argument of a complex number
+3. The polar representation of a complex number
+4. The exponential form of a complex number
+5. The n-th power of a complex number
+6. The n-th roots of a complex number
+7. Every polynomial has a complex root
+
+                                                  2 / 40
+The modulus of a complex number
+Definition
+If z = x + iy = (x, y ), we define the modulus of z as
+                                           p
+                                      |z| = x 2 + y 2 .
+
+This quantity represents the distance from the origin to the point z.
+
+
+
+
+                                                                        3 / 40
+Some properties of the modulus
+
+Let z1 , z2 ∈ C and n ∈ N. Then
+
+          •     |z1 ± z2 | ≤ |z1 | + |z2 |,   (The triangle inequality)
+          •     |z1 · z2 | = |z1 | · |z2 |,
+          •     |z n | = |z|n ,
+          •     |z|2 = z · z̄,
+                         z̄
+          •     z −1 = 2 .
+                       |z|
+
+Proof: Exercise. (It is easy to verify)
+
+
+
+
+                                                                          4 / 40
+Geometric meaning
+
+
+
+
+                    5 / 40
+                                    |z1 + z2 | ≤ |z1 | + |z2 |,
+
+Proof:
+
+
+            L.H.S = |z1 + z2 | = |x1 + iy1 + x2 + iy2 | = |(x1 + x2 ) + i(y1 + y2 )|
+                    q                              q             q
+                  = (x1 + x2 ) + (y1 + y2 ) ≤ x1 + y1 + x22 + y22
+                                 2            2         2    2
+
+
+Last step due to the Cauchy-Schwarz inequality:
+                                           q
+                         (x1 x2 + y1 y2 ) ≤ (x12 + y12 )(x22 + y22 ).
+
+
+
+
+                                                                                       6 / 40
+7 / 40
+Exercise:
+
+Let z1 = 1 + 2i and z2 = 3 + 4i. Which of the following statements is/are correct?
+
+A. z2 > z1 .
+B. |z2 | > |z1 |.
+C. Both statements A and B are correct.
+
+
+
+
+                                                                                     8 / 40
+Exercise:
+
+Let z1 = 1 + 2i and z2 = 3 + 4i. Which of the following statements is/are correct?
+
+A. z2 > z1 .
+B. |z2 | > |z1 |.
+C. Both statements A and B are correct.
+
+
+
+
+                                                                                     9 / 40
+The (principal) argument of a complex number
+Definition
+The principal argument of a complex number z = x + iy 6= 0, denoted by Arg(z), is the
+angle between the real axis and the line Oz in radians, where Arg(z) ∈ (−π, π] (see figure
+below):
+
+
+
+
+Remark: All angles are measured in radians!!
+
+                                                                                         10 / 40
+The sign of principal argument
+
+
+
+
+ • Clockwise direction: Arg(z) < 0;
+ • Counterclockwise direction: Arg(z) > 0.
+
+                                             11 / 40
+Consider the principal argument given the complex number below.
+
+                z1 = 1 + i,   z2 = 1 − i,   z3 = −1 − i,   z4 = −1 + i.
+
+
+
+
+                                                                          12 / 40
+Consider the principal argument given the complex number below.
+                 z1 = 1 + i,    z2 = 1 − i,   z3 = −1 − i,     z4 = −1 + i.
+
+
+Solution.
+
+
+
+
+  • Arg(z1 ) = arctan( yx ) = π4 , Arg(z2 ) = arctan( yx ) = − π4 ;
+  • Arg(z3 ) = −π + arctan( yx ) = − 3π                             y    3π
+                                        4 , Arg(z4 ) = π + arctan( x ) = 4
+                                                                              13 / 40
+Definition
+The argument of z, denoted by arg(z), is
+
+                        arg(z) = Arg(z) + 2kπ,   with k ∈ Z.
+
+
+Remark: We can associate to any z ∈ C infinitely many values of arg(z).
+Remark: For any complex number z = x + iy 6= 0, one can find the principal argument
+by using the following formula:
+
+                                 arctan( yx ),
+                                
+                                
+                                                 if x > 0,
+                                         y
+                                
+                                arctan( x ) + π, if x < 0 and y ≥ 0,
+                                
+                                
+                                
+                  θ = Arg(z) = arctan( yx ) − π, if x < 0 and y < 0,
+                                 π
+                                  2,              if x = 0 and y > 0,
+                                
+                                
+                                
+                                
+                                
+                                 π
+                                 −2,              if x = 0 and y < 0.
+
+                                                                                      14 / 40
+Example
+                                                   √
+Find arg(z) and Arg(z) for the complex number z = − 3 − i.
+
+
+
+
+The principal argument is
+                                         y           π      5
+                      Arg (z) = arctan          −π =     −π =− π
+                                          x            6      6
+and
+                                         5
+              arg (z) = Arg (z) + 2nπ = − π + 2nπ,        n = 0, ±1, ±2, ...
+                                         6
+                                                                               15 / 40
+Exercise:
+                                                   √
+Find arg(z) and Arg(z) for the complex number z = − 3 + i.
+
+
+
+
+                                                             16 / 40
+Exercise:
+                                                   √
+Find arg(z) and Arg(z) for the complex number z = − 3 + i.
+Solution.
+
+
+
+
+The principle argument is
+                                          y              π      2π
+                        Arg(z) = arctan          +π =−       +π =    ,
+                                           x               3       3
+and all arguments are
+                                               2π
+                  arg(z) = Arg(z) + 2nπ =         + 2nπ,    n = 0, ±1, ±2, · · ·
+                                                3
+                                                                                   17 / 40
+The polar representation of a complex number
+Using the modulus and the principal argument of a complex number we introduce the
+polar representation, or polar form, of a complex number: For any z = x + iy 6= 0 we write
+                                  z = r (cos θ + i sin θ),
+where r = |z| > 0 and θ = Arg(z) ∈ (−π, π].
+
+
+
+
+                                                                                         18 / 40
+Exercise:
+                                      √
+Give the polar representation of z = − 3 − i.
+
+
+
+
+                                                19 / 40
+Exercise:
+                                      √
+Give the polar representation of z = − 3 − i.
+
+Solution: Let z = r (cos θ + i sin θ), where r > 0 and θ = Arg(z). Then
+                         q               √        p           √
+                    r = ((−1)2 + (− 3)2 ) = (1 + 3) = 4 = 2
+
+and                                              
+                                             −1               5π
+                            θ = tan−1        √        −π =−      .
+                                            − 3                6
+                                    √
+So the polar representation of z = − 3 − i is z = 2(cos −5π       −5π
+                                                         6 + i sin 6 ).
+
+
+
+
+                                                                          20 / 40
+What about a special case, r = 1 and θ ∈ R?
+
+
+
+
+                                              21 / 40
+The exponential form of a complex number
+
+Let θ ∈ R. We define
+                       eiθ = cos θ + i sin θ   (Euler’s formula).
+
+
+
+
+                                                                    22 / 40
+For any z 6= 0 we define the exponential form of z to be
+
+                             z = r (cos θ + i sin θ) = re iθ ,
+
+where r = |z| > 0 is the modulus of the complex number and θ = Arg(z) ∈ (−π, π] is the
+principal argument of z.
+
+
+
+
+                                                                                     23 / 40
+Exercise:
+                                                     √
+Give the exponential form of the complex number z = − 3 − i.
+
+
+
+
+                                                               24 / 40
+Exercise:
+                                                     √
+Give the exponential form of the complex number z = − 3 − i.
+
+Solution: We have found in the previous exercise that
+r = 2 and θ = − 5π6 , so     √                  5
+the exponential form of z = − 3 − i is z = 2e − 6 πi .
+
+
+
+
+                                                               25 / 40
+Useful properties of polar/exponential forms
+
+Consider two complex numbers z1 = r1 e iθ1 = r1 (cos θ1 + i sin θ1 ) and
+z2 = r2 e iθ2 = r2 (cos θ2 + i sin θ2 ). Then
+                   z1 · z2 = r1 r2 [cos(θ1 + θ2 ) + i sin(θ1 + θ2 )] = r1 r2 e i(θ1 +θ2 )
+                    and
+                   z1   r1                                 r1
+                      = [cos(θ1 − θ2 ) + i sin(θ1 − θ2 )] = e i(θ1 −θ2 ) .
+                   z2   r2                                 r2
+
+Proof: Exercise.
+Exercise
+                                   √
+Compute z1 · z2 and zz12 for z1 = − 3 − i, z2 = 1 + i.
+
+
+
+
+                                                                                            26 / 40
+Useful properties of polar/exponential forms
+
+Consider two complex numbers z1 = r1 e iθ1 = r1 (cos θ1 + i sin θ1 ) and
+z2 = r2 e iθ2 = r2 (cos θ2 + i sin θ2 ). Then
+                   z1 · z2 = r1 r2 [cos(θ1 + θ2 ) + i sin(θ1 + θ2 )] = r1 r2 e i(θ1 +θ2 )
+                    and
+                   z1   r1                                 r1
+                      = [cos(θ1 − θ2 ) + i sin(θ1 − θ2 )] = e i(θ1 −θ2 ) .
+                   z2   r2                                 r2
+
+Proof: Exercise.
+Exercise
+                                   √
+Compute z1 · z2 and zz12 for z1 = − 3 − i, z2 = 1 + i.
+                         5            √ π
+Solution: As z1 = 2e − 6 πi and z2 = 2e 4 i , we have that
+                              √     7        z1 √ − 13 πi √ 11 πi
+                  z1 · z2 = 2 2e − 12 πi and    = 2e 12 = 2e 12 .
+                                             z2
+                                                                                            27 / 40
+The nth power of a complex number
+If z = re iθ = r (cos θ + i sin θ), then for n = 0, 1, 2, ... we have that
+                               (z)n = r n [cos(nθ) + i sin(nθ)] = r n e inθ .
+
+
+Example
+Find i 0 , i 2 , i 3 and i 4
+
+
+
+
+                                                                                28 / 40
+The nth power of a complex number
+If z = re iθ = r (cos θ + i sin θ), then for n = 0, 1, 2, ... we have that
+                               (z)n = r n [cos(nθ) + i sin(nθ)] = r n e inθ .
+
+
+Example
+Find i 0 , i 2 , i 3 and i 4
+                                  π
+Solution: Because i = 1 · e 2 i , we have that
+                                          i 0 = 10 · e 0i = 1,
+                                          i 2 = 12 · e πi = −1,
+                                                       3π
+                                          i 3 = 13 · e 2 i = −i
+                                           and i 4 = 14 · e 2πi = 1.
+
+                                                                                29 / 40
+The nth roots of a complex number
+
+For a given z ∈ C, the equation
+                                             ω n = z,
+has exactly n distinct solutions ω, or equivalently, the complex number z has n roots of
+order n.
+
+If z = re iθ then the roots are
+                        √        1   θ+2kπ
+                         n
+                           z = r n ei n ,       with k = 0, 1, . . . n − 1.
+
+                                                            1
+All the nth roots of z = re iθ have the same modulus r n and principal arguments which
+differ by 2π
+           n .
+
+                                                                                           30 / 40
+Graphically, they can be represented by the vertices of a regular polygon with n sides
+                                                 1
+inscribed in a circle with center O and radius r n .
+For example, the following figure shows that polygon for n = 5:
+
+
+
+
+                                                   (d) Some roots of unity.
+
+
+
+
+                                                                                         31 / 40
+Example
+Find all the 5th roots of 1 in the complex plane.
+
+
+
+
+                                                    32 / 40
+Example
+Find all the 5th roots of 1 in the complex plane.
+Solution: Let ω0 , ω1 , ω2 , ω3 , ω4 be the five 5th roots of 1. Note that if z = 1, we have
+that z = re iθ = re i(θ+2kπ) with r = 1, k ∈ Z and θ = 0.
+So                     √          0+2kπ     2kπ
+                          1 = ei 5 = ei 5 ,
+                        5
+                                                     with k = 0, 1, 2, 3, 4.
+                    1      2kπ
+If we define ωk = 1 5 = e i 5 , with k = 0, 1, 2, 3, 4, then we can conclude that
+                                           2π          4π
+                          ω0 = 1, ω1 = e i 5 , ω2 = e i 5 ,
+                                   6π       4π                8π     2π
+                          ω3 = e i 5 = e −i 5 and ω4 = e i 5 = e −i 5 .
+
+
+
+
+                                                                                               33 / 40
+Theorem (The Fundamental Theorem of Algebra)
+Every non-constant polynomial has a root in the complex plane.
+A sketch of the proof: Let p(z) = an z n + ... + a1 z + a0 be a polynomial with complex
+coefficients, an 6= 0, a0 6= 0. Let z = re iθ , r > 0. Note that for every fixed r we have that
+p(re iθ ) defines a parametrisation of a closed curve with parameter θ. Additionally, note
+that for r  1, r fixed, that curve is approximately a circle of radius |an |r n with the origin
+at its center and for r  1 that curve is approximately a small circle with a0 at its center
+(see figure). By decreasing r , contracting that large circle, which has the origin at its
+interior, to that small circle, which does not have the origin at its interior, we can only
+conclude that there exists an r , say r0 for which p(re iθ ) defines a curve that intersects
+with the origin, say for θ = θ0 . Thus for z = r0 e iθ0 we have that p(z) = 0. This proves
+that every polynomial has a root in the complex plane. q.e.d.
+Note: such theorem states that every non-constant single-variable polynomial with
+complex coefficients has at least one complex root.
+
+                                                                                               34 / 40
+Remark
+  • Large r (Early Frames): The curve looks like a large circle centered at the origin.
+    This is because the highest-degree term z 2 dominates p(z) = z 2 + 1 when r is large.
+    For z = re iθ , z 2 = r 2 e i2θ , so p(z) ≈ z 2 , tracing a circle of radius r 2 around the
+    origin.
+  • Intermediate r (Middle Frames):As r shrinks, the curve deforms: it moves from the
+    large circle toward a smaller shape. The constant term +1 starts to influence the
+    curve, pulling it away from the origin.
+  • Small r (Late Frames): The curve becomes a small circle centered near 1
+    (since p(z) ≈ 1 when r is tiny). The origin is now outside this small circle.
+As r shrinks, the curve continuously transitions from a large circle (with the origin inside)
+to a small circle (with the origin outside). By the continuity of polynomials, the curve
+must cross the origin at some intermediate r . When it crosses the
+origin, p(z) = 0—proving a root exists.
+                                                                                              35 / 40
+                                                           √
+• If p(z) = z 2 + 1, we have known that its roots is z =       −1 = ±i.
+
+
+
+
+                                                                          36 / 40
+37 / 40
+Exercise (Corollary of The Fundamental Theorem of Algebra)
+Let n ∈ N. Prove that for any nth degree polynomial p(z) there exist constants
+C , b1 , ..., bn ∈ C such that
+
+                              p(z) = C (z − b1 ) · ... · (z − bn ).
+
+
+Note: such theorem states that a polynomial of degree n with complex coefficients has n
+complex roots, some of which may be repeated, and hence such polynomials can always
+be factorize into n linear factors given by these complex roots.
+Exercise
+Let p(z) be a polynomial with real coefficients. Prove that if z0 is a root of p(z), we have
+that z0 is a root of p(z) as well.
+Note: such polynomials with real coefficients can be factorized into linear and irreducible
+quadratic factors with real coefficients (has two complex roots, one is a + bi and the
+other is a − bi). Thus, a polynomial with real coefficients has an even number of complex
+roots (or none) and the rest are real roots.                                               38 / 40
+Example
+Find the roots of the polynomial x 2 − 4x + 29.
+Solution.
+by quadratic formula
+                    p                         √              √
+                4 ± (−4)2 − (4 × 1 × 29)   4 ± 16 − 116   4 ± −100
+           x=                            =              =
+                          2×1                   2             2
+                4 ± 10i
+             =          = 2 ± 5i
+                   2
+Thus, the roots of the polynomial are x1 = 2 + 5i and x2 = 2 − 5i.
+
+
+
+
+                                                                     39 / 40
+Take home message
+
+In this lecture, what we have seen:
+   • The modulus of a complex number.
+  • The argument of a complex number.
+  • The polar representation of a complex number.
+  • The exponential form of a complex number.
+  • The n-th power of a complex number.
+  • The n-th roots of a complex number.
+  • Every polynomial has a complex root.
+
+
+
+
+                                                    40 / 40
+

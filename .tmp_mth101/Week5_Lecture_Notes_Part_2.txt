@@ -1,0 +1,318 @@
+Laurent Series
+ MTH101: Lecture 10
+Last lecture
+
+
+
+Last lecture we have seen:
+  • Power series.
+  • Power series representations of analytic functions.
+  • Taylor series and Maclaurin series.
+
+
+
+
+                                                          1 / 17
+Overview
+
+
+
+
+1. Laurent series
+
+
+
+
+                    2 / 17
+Laurent series
+Theorem (Laurent’s Theorem)
+Let f(z) be an analytic function on the annulus
+
+                                       {z ∈ C : R1 < |z − z0 | < R2 }.
+
+Then the function f(z) can be represented as an infinite sum
+                      ∞
+                      X                       ∞
+                                              X        bn
+             f(z) =         an (z − z0 )n +
+                                                    (z − z0 )n
+                      n=0                     n=1
+                                                                    b1        b2
+                 = a0 + a1 (z − z0 ) + a2 (z − z0 )2 + · · · +            +           + ···
+                                                                 (z − z0 ) (z − z0 )2
+
+ where R1 < |z − z0 | < R2 . The above series is called a Laurent series.
+           X∞
+                   bn
+The sum                    is called the principal part of the Laurent series (for the
+               (z − z0 )n
+           n=1
+singularity of f(z) at z0 ).                                                                  3 / 17
+Theorem (Cont.)
+Let γ be any circle with center z0 , counterclockwise orientation and radius r ∈ (R1 , R2 ).
+Then the coefficients an and bn of the Laurent Series are given by
+                                          I
+                                        1        f(z)
+                                an =                      dz
+                                       2πi γ (z − z0 )n+1
+
+and                         I                                  I
+                       1                 n−1              1          f(z)
+                 bn =            (z − z0 )     f(z) dz =                       dz.
+                                                               γ (z − z0 )
+                      2πi                                2πi               1−n
+                             γ
+
+This theorem is known as Laurent’s theorem.
+
+
+
+
+                                                                                               4 / 17
+Remark
+In general it is very difficult to compute the coefficients an , bn of the Laurent series of a
+function f(z) directly.
+Sometimes it is easier to somehow relate the function f(z) to a function whose Laurent
+series is known.
+
+
+
+
+                                                                                                 5 / 17
+Example (Use of Maclaurin series)
+Expand the function
+                                          cos z
+                                            z4
+as a Laurent series and determine the precise region of convergence.
+Solution: Note that
+                                  ∞
+                                  X              z2n
+                        cos z =         (−1)n         ,   for all z ∈ C.
+                                                (2n)!
+                                  n=0
+
+Thus,
+                                   ∞
+                                   X         2n   X (−1)n  ∞
+                      cos z     −4       n z
+                            = z     (−1)        =         z2n−4
+                       z4                 (2n)!     (2n)!
+                                   n=0                    n=0
+
+and the region of convergence is C\{0}.
+
+                                                                           6 / 17
+Example (Another example)
+                              z
+Expand the function f(z) = z2e−z3 for 0 < |z| < R and determine the precise region of
+convergence.
+Solution: Note that
+                                      ∞ n
+                                      X z
+                               ez =              ,   for all z ∈ C,
+                                            n!
+                                      n=0
+and
+                                     X      ∞
+                                1
+                                   =   zn              for |z| < 1.
+                               1−z
+                                            n=0
+Thus
+                                                     
+          ez     1    ez    1          z2 z3                                     
+               = 2·      = 2 · 1+z+        +   + · · · · 1 + z + z2 + z3 + · · ·
+       z −z
+        2    3  z 1−z       z          2! 3!
+                                            
+                 1            5   8             1      1 5 8
+               = 2 · 1 + 2z + z2 + z3 + · · · = 2 + + + z + · · ·
+                z             2   3             z      z 2 3
+and the precise region of convergence is 0 < |z| < 1.
+                                                                                        7 / 17
+Example (Substitution)
+Find the Laurent series of z2 e1/z with center 0.
+Solution: Note that
+                                      ∞ n
+                                      X
+                                 z      z
+                                e =              ,    for all z ∈ C.
+                                            n!
+                                      n=0
+
+Thus the Laurent series of z2 e1/z with center 0 is
+                                            ∞ −n
+                                            X                 ∞
+                                                              X
+                                              z                 1
+                             z2 e1/z = z2                 =              z2−n
+                                                     n!             n!
+                                            n=0               n=0
+
+for 0 < |z| < ∞.
+
+
+
+                                                                                8 / 17
+Example
+We know that
+                                    X   ∞
+                               1
+                                  =   zn       for |z| < 1.
+                              1−z
+                                       n=0
+                          1
+Can the function f(z) = 1−z be represented as a Laurent series with center z0 = 0 outside
+the disk {z ∈ C||z| < 1}?
+
+
+
+
+                                                                                            9 / 17
+Answer:
+The function f(z) is analytic on C \ {1}, which means that it is analytic on the annulus
+
+                                {z ∈ C|1 < |z| < +∞}.
+
+Note that
+                                                 1
+                               |z| > 1   ⇐⇒        < 1.
+                                                 z
+So                                                       !      ∞        n
+                         1        1       1       1             1X    1
+                 f(z) =     = 1        =−                    =−
+                        1−z  z( z − 1)    z     1 − 1z          z     z
+                                                                n=0
+      1
+for   z   < 1.
+
+
+
+                                                                                           10 / 17
+                               P
+                         1
+This means that f(z) = 1−z   = ∞ n=0 (−1)z
+                                           −n−1 for |z| > 1, so f(z) can be represented as
+
+a Laurent series with center z0 = 0 outside the disk {z ∈ C||z| < 1}.
+
+
+
+
+                                                                                             11 / 17
+Example
+Find all the Laurent series with center z0 = 0 of the function
+                                      4 − 3z      1   2
+                          f(z) =               =    +    .
+                                   z2 − 3z + 2   1−z 2−z
+
+
+
+
+                                                                 12 / 17
+Solution
+The function f(z) is analytic on D = C \ {1, 2}.
+We define the following three sets:
+ 1. A1 = {z ∈ C||z| < 1},
+ 2. A2 = {z ∈ C|1 < |z| < 2} and
+ 3. A3 = {z ∈ C|2 < |z| < ∞}.
+
+
+
+
+                                                   13 / 17
+                  1        2
+1. On A1 both 1−z    and 2−z  are analytic and can respectively be represented as the
+Taylor series with center z0 = 0
+
+                                     X      ∞
+                                1
+                                   =   zn , where |z| < 1
+                               1−z
+                                           n=0
+
+and
+                       2     1     X  z n  ∞
+                                                    z
+                          =    z =          , where   < 1.
+                      2−z   1− 2       2            2
+                                            n=0
+
+So on A1 we have that
+                               ∞
+                               X           ∞
+                                           X            ∞ 
+                                                        X        
+                                     n       1     n           1
+                      f(z) =         z +            z =    1 + n zn .
+                                                 2n           2
+                               n=0         n=0         n=0
+
+
+
+
+                                                                                        14 / 17
+2. On A2 we have that
+                                     !           ∞        n
+               1     1        1              1X        1                    1
+                  =−                      =−                    ,   where     <1
+              1−z    z      1 − 1z           z         z                    z
+                                                 n=0
+
+and
+                      2      1      X  z n
+                                           ∞
+                         =        =          , where |z| < 2.
+                     2−z   1 − 2z       2
+                                           n=0
+
+Thus, on A2 we have that
+                                    ∞
+                                    X             ∞
+                                                  X 1 n
+                           f(z) =     (−1)z−n−1 +      z .
+                                                    2n
+                                    n=0                    n=0
+
+
+
+
+                                                                                   15 / 17
+3. On A3 we have that
+                                          !         ∞        n
+                 1     1           1             1X       1                  1
+                    =−                        =−                   , where     <1
+                1−z    z         1 − 1z          z        z                  z
+                                                    n=0
+
+and                                       !         ∞        n
+                 2     2           1             2X       2                  2
+                    =−                        =−                   , where     < 1.
+                2−z    z         1 − 2z          z        z                  z
+                                                   n=0
+
+Thus, on A3 we have that
+                        ∞
+                        X               ∞
+                                        X                     ∞
+                                                              X
+             f(z) = −         z−n−1 −         2n+1 z−n−1 =      (−1 − 2n+1 )z−n−1 .
+                        n=0             n=0                   n=0
+
+So with the Laurent series of f on A1 , A2 and A3 we have found all the Laurent series
+with center z0 = 0 of the function f(z).
+
+                                                                                         16 / 17
+Take home message
+
+
+
+
+Today what we have seen:
+  • Laurent series.
+
+
+
+
+                           17 / 17
+

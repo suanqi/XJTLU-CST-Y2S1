@@ -95,10 +95,10 @@ course: EEE104 Digital Electronics (I)
 
 ## 自测 Checklist
 
-- [ ] 双向移位：R/L=HIGH 右移（G1–G4）/ LOW 左移（G5–G8）Bidirectional shifting
-- [ ] 74HC194 模式表 S1S0：00 保持 / 01 右移 / 10 左移 / 11 装载；SR SER、SL SER、CLR 异步清零 74HC194
-- [ ] 移位寄存器计数器 = 串行输出接回串行输入 Definition
-- [ ] Johnson：Q̄ 反馈、先填 1 再填 0、n 级 = 2n 状态（4 位 8 状态、5 位 10 状态）Johnson counter
-- [ ] Johnson 非法初值 → 在另一组 8 状态循环（必须强制置入合法状态）
-- [ ] Ring：Q 反馈、n 级 = n 状态 Ring counter
-- [ ] 优缺点：状态利用率低（Ring n/2ⁿ、Johnson 2n/2ⁿ）；无需译码电路；必须初始化
+- [x] 双向移位：R/L=HIGH 右移（G1–G4）/ LOW 左移（G5–G8）Bidirectional shifting
+- [x] 74HC194 模式表 S1S0：00 保持 / 01 右移 / 10 左移 / 11 装载；SR SER、SL SER、CLR 异步清零 74HC194
+- [x] 移位寄存器计数器 = 串行输出接回串行输入 Definition
+- [x] Johnson：Q̄ 反馈、先填 1 再填 0、n 级 = 2n 状态（4 位 8 状态、5 位 10 状态）Johnson counter
+- [x] Johnson 非法初值 → 在另一组 8 状态循环（必须强制置入合法状态）
+- [x] Ring：Q 反馈、n 级 = n 状态 Ring counter
+- [x] 优缺点：状态利用率低（Ring n/2ⁿ、Johnson 2n/2ⁿ）；无需译码电路；必须初始化

@@ -1,0 +1,87 @@
+ MTH101:                 Tutorial 4
+
+
+Xi’an Jiaotong-Liverpool University, Suzhou
+
+
+
+
+                       MTH101:    Tutorial 4   1/4
+               Z
+1. Calculate        z sinh(z 2 ) dz if C is any curve from 0 to πi/2.
+               IC
+2. Calculate        (|z| + z) dz, where C is the unit circle with
+                C
+             orientation.
+   clockwise I
+                        2
+3. Calculate        e −z dz, where C is the unit circle with
+                C
+   counterclockwise
+              I       orientation.
+                    1
+4. Calculate              dz, where C is the unit circle with
+               C 2z − 1
+   counterclockwise   orientation.
+                 2z − 1
+              I
+5. Calculate      2
+                          dz where C is the curve depicted in the
+               C z −z
+   figure below.
+
+
+
+
+                                      MTH101:   Tutorial 4              2/4
+               I
+                   dz
+6. Calculate    2
+                        , where C is given by the equation
+            C z +4
+     2         2
+   4x + (y − 2) = 4 and has counterclockwise orientation.
+                        2
+                      ez
+               I
+7. Calculate      2
+                               dz, where C2 = {z ∈ C||z| = 2}
+              C z (z − 1 − i)
+   and has counterclockwise orientation, C1 = {z ∈ C||z| = 1}
+   and has clockwise orientation and C = C1 ∪ C2 .
+             I
+                tan πz
+8. Calculate             dz, where C is the ellipse given by the
+              C    z2
+   equation 16x 2 + y 2 = 1 with clockwise orientation.
+
+
+
+
+                                  MTH101:   Tutorial 4             3/4
+                              √
+                   2z 2 − iz + 3
+                I
+ 9. Calculate                      dz for R = 1 and for 2 < R < 3,
+               γR (z + 3)(2z − 3)
+    where γR is the circle with radius R, center c = − 32 and has
+    counterclockwise orientation (see figure below).
+
+
+
+
+                       cos2 z
+                I
+10. Calculate       z
+                                   dz, where
+                γ (e − 1)(z − πi)
+    γ = {z ∈ C||z − πi| = 2} and has counterclockwise
+    orientation.
+              I
+                      sinh z
+11. Calculate      2
+                                 dz, where γ is the curve given by
+                γ z (z + 2 − 3i)
+    the equation (x − 1)2 + y 2 = 4 and has clockwise orientation.
+                                  MTH101:   Tutorial 4               4/4
+

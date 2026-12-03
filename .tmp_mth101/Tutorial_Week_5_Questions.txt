@@ -1,0 +1,75 @@
+ MTH101:                 Tutorial 5
+
+
+Xi’an Jiaotong-Liverpool University, Suzhou
+
+
+
+
+                       MTH101:    Tutorial 5   1/5
+1. Write the Taylor series with center z0 = 7 of the function
+                                       1
+                           f (z) =
+                                      4−z
+and find for which values of z that series is convergent.
+
+2. Find the Taylor series with center z0 = 0 of the function
+                                       z
+                          f (z) =
+                                    (1 + z)3
+
+and find its radius of convergence.
+
+
+
+
+                                      MTH101:   Tutorial 5      2/5
+3. Write the function
+                                    2 3
+                           f (z) =    ez,
+                                   z5
+as a Laurent series with center z0 = 0.
+
+4. Find the Laurent series of
+                                     cos z
+                         f (z) =
+                                   (z − π)2
+
+with center z0 = π and deduce for which values of z that series is
+convergent.
+
+
+
+
+                                     MTH101:   Tutorial 5            3/5
+5. Give all the Laurent series with center z0 = 0 of the function
+                                      3
+                         f (z) =               .
+                                   32z 4 + 2
+
+
+6. Write all the Laurent series with center z0 = 1 of the function
+
+                            f (z) = 1/z.
+
+
+
+
+                                     MTH101:       Tutorial 5        4/5
+7. For the following functions, determine the location of the
+isolated singularities, classify the singularities and compute the
+corresponding residues.
+
+(1) e 1/(1−z) .
+      sin 2z
+(2)          .
+        z6
+        8
+(3)          .
+      1 + z2
+
+
+
+
+                                     MTH101:   Tutorial 5            5/5
+

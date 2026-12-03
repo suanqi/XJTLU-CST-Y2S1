@@ -1,0 +1,422 @@
+Cauchy’s integral formula
+       MTH101: Lecture 8
+Last lecture
+
+
+
+Last lecture we have seen:
+  • Cauchy’s integral theorem.
+  • Using Cauchy’s integral theorem for multiply connected domains.
+
+
+
+
+                                                                      1 / 27
+Overview
+
+
+
+1. Cauchy’s integral formula
+
+
+2. Applications of Cauchy’s integral formula
+
+
+
+
+                                               2 / 27
+Cauchy’s integral formula
+Theorem
+If f(z) is analytic on a simply connected domain D, then for any point z0 ∈ D and any
+counterclockwise oriented simple closed path C that encloses the point z0 we have
+                                 I
+                                     f(z)
+                                           dz = 2πi f(z0 ),
+                                    z − z0
+                               C
+
+or                                             I
+                                          1         f(z)
+                              f(z0 ) =                    dz.
+                                         2πi       z − z0
+                                               C
+
+
+
+
+                                                                                        3 / 27
+Idea to proof Cauchy’s integral formula
+We draw a circle Cr , with radius r around the point z0 , small enough to be completely
+                 f(z)
+inside C. Since z−z  0
+                       is analytic in the region lying between Cr and C, we have
+                  I                     I
+              1         f(z)         1        f(z)
+                              dz =                  dz
+             2πi C z − z0           2πi Cr z − z0
+                                        I                             I
+                                     1      f(z) − f(z0 )      f(z0 )    1
+                                 =                        dz +                dz.
+                                    2πi Cr z − z0               2πi Cr z − z0
+The last integral is seen to be equal to f(z0 ). To complete the proof, it suffices to show
+that the first integral equals zero.
+
+
+
+
+                                                                                              4 / 27
+Continued
+Since f is continuous at z0 , for each ϵ > 0, there exists δ > 0, such that
+
+                             |f(z) − f(z0 )| < ϵ,   as |z − z0 | < δ.
+
+Now, suppose we choose r < δ (it’s necessary to guarantee that Cr lies completely inside
+C), the modulus of first integral is bounded by
+                      I                          I
+                  1        f(z) − f(z0 )       1     |f(z) − f(z0 )|
+                                         dz ≤                        |dz|
+                 2πi Cr z − z0                2π Cr |z − z0 |
+                                                  I
+                                               1
+                                            =         |f(z) − f(z0 )| · |dz|
+                                              2πr Cr
+                                                  I
+                                               ϵ               ϵ
+                                            <         |dz| =       · 2πr = ϵ,
+                                              2πr Cr          2πr
+
+as ϵ is small, the value of that integral is 0.
+                                                                                           5 / 27
+Exercise
+Compute                               I
+                                           e2z
+                                               dz,
+                                        γ z+4
+
+where γ is the circle with center c = −3, radius 2 and counterclockwise orientation.
+
+
+
+
+                                                                                       6 / 27
+Solution:
+The function f(z) = e2z is entire and therefore analytic on any simply connected domain
+D ⊂ C that includes γ.
+Let z0 = −4. Then z0 lies in the interior of γ,
+so by Cauchy’s integral formula
+                    I               I
+                         e2z             f(z)
+                               dz =             dz = 2πif(z0 ) = 2e−8 πi.
+                     γ z +   4       γ z  − z 0
+
+
+
+
+                                                                                          7 / 27
+Multiply connected domains
+Theorem
+If f(z) is analytic on a domain that includes C1 and C2 and z0 is a point in that domain,
+as described in the figure below, then
+                          I               I
+                               f(z)            f(z)
+                                     dz +            dz = 2πi f(z0 ).
+                           C1 z − z0       C2 z − z0
+
+
+
+
+                                                                                            8 / 27
+Exercise
+Compute                             I
+                                           sin z
+                                                     dz,
+                                     C   4z2 − 8iz
+where C is the union of the counterclockwise square with vertices ±3, ±3i and the
+clockwise square with vertices ±1, ±i (see figure below).
+
+
+
+
+                                                                                    9 / 27
+Solution:
+Note that 4z2 − 8iz = 0 if and only if z = 0, or z = 2i and that of these two points only
+z = 2i lies in the region enclosed between the two squares. Let
+                                           sin z
+                                  f(z) =         ,   z0 = 2i.
+                                            4z
+Let C1 be the larger square and let C2 be the smaller square in the figure on the previous
+slide. Then f(z) is analytic away from z = 0, so
+
+               I                  I                  I
+                    sin z               f(z)               f(z)
+                           dz =                dz +              dz = 2πi f(z0 )
+                C 4z − 8iz          C1 z − 2i         C2 z − 2i
+                    2
+
+                                       sin(2i)    πi
+                                 = 2πi          =     sinh 2,
+                                          8i       4
+                                                  H      H      H
+where the first equality since C = C1 ∪ C2 , then C = C1 + C2 , the second equality by
+the Cauchy integral formula over multiply connected domain since f(z) is analytic and
+take z0 = 2i.
+                                                                                             10 / 27
+More exercises
+Exercise
+Compute                                I
+                                          z−2
+                                               dz,
+                                        C z −z
+                                           2
+
+where C is the circle with counterclockwise orientation, the origin at its center and radius
+2.
+
+
+
+
+                                                                                           11 / 27
+Cauchy’s integral formula for derivatives
+
+Theorem (Generalized Cauchy Integral Formula)
+If f(z) is analytic on a domain D, then for any point z0 ∈ D, any counterclockwise
+oriented simple closed path γ that encloses z0 and whose interior belongs to D and any
+positive integer n, we have
+                              I
+                                     f(z)           2πi (n)
+                                               dz =     f (z0 ),
+                               γ (z − z0 )
+                                           n+1       n!
+or                                                 I
+                               (n)            n!         f(z)
+                              f      (z0 ) =                      dz.
+                                                   γ (z − z0 )
+                                             2πi              n+1
+
+Moreover, f(z) is infinitely differentiable and each of its derivatives is again an analytic
+function on D.
+
+                                                                                               12 / 27
+Intuition: take f′ (z0 ) as an example, we differentiate both sides of the Cauchy integral
+formula formally about z0 (holding z fixed), intuitively, we have
+                          I                  I                        I
+                   1 d         f(z)       1       d f(z)           1        f(z)
+       f′ (z0 ) =                   dz =                    dz =                   dz.
+                  2πi dz0 C z − z0       2πi C dz0 z − z0         2πi C (z − z0 )2
+
+Indeed, consider
+                                            I
+                   f(z0 + h) − f(z0 )    1       f(z)
+                                      −                  dz
+                           h            2πi C (z − z0 )2
+                             I                                        
+                       1    1          f(z)       f(z)         f(z)
+                    =                         −          −h             dz
+                       h 2πi C z − z0 − h z − z0            (z − z0 )2
+                           I
+                        h              f(z)
+                    =                               dz.
+                       2πi C (z − z0 − h)(z − z0 )2
+
+It suffices to show that the value of the last integral goes to 0 as h → 0.
+
+                                                                                             13 / 27
+Continued
+To estimate the value of the last integral, we draw the circle C2d : |z − z0 | = 2d inside
+the domain bounded by C and choose h, such that 0 < |h| < d.
+For each point z on the curve C, it is outside the circle C2d so that
+
+                           |z − z0 | > d   and   |z − z0 − h| > d.
+
+Let |f(z)| ≤ M on C, and L is the total arc length of C. Then
+                           I
+                        h               f(z)                |h| ML
+                                                      dz ≤         .
+                       2πi C (z − z0 − h)(z − z0 )  2      2π d3
+
+So
+                           I
+                      h                 f(z)                     |h| ML
+                 lim                                    dz ≤ lim        = 0.
+                 h→0 2πi    C (z − z 0 −  h)(z − z 0 )2      h→0 2π  d3
+
+                                                                                             14 / 27
+Continued
+
+Thus, by definition,
+                                                            I
+                   ′             f(z0 + h) − f(z0 )    1           f(z)
+                   f (z0 ) = lim                    =                       dz.
+                                                              C (z − z0 )
+                             h→0         h            2πi                 2
+
+
+
+By induction, we can show the general result
+                                 I
+                              n!        f(z)
+                    (n)
+                   f (z0 ) =                    dz,         n = 1, 2, 3, · · · ,
+                             2πi C (z − z0 )n+1
+
+for any z0 inside C.
+
+
+
+                                                                                   15 / 27
+Example
+               R     e2z
+Evaluate I =       C z4 dz, where C :    |z| = 1.
+
+Solution. With Cauchy’s formula for derivatives this is easy. f(z) = e2z . Then,
+                                     Z
+                                          e2z      2πi ′′′    8
+                                I=         4
+                                              dz =     f (0) = πi.
+                                        C z         3!        3
+
+
+
+
+                                                                                   16 / 27
+Exercise
+Compute                             I
+                                        sin z + cos z
+                                                      dz,
+                                      γ    (z + i)3
+where γ is the circle with clockwise orientation, center c = 1 and radius 2 with
+counterclockwise orientation.
+Solution:
+Note that (z + i)3 = 0 if and only if z = −i and that −i lies in the interior of γ.
+
+
+
+
+                                                                                      17 / 27
+Note that f(z) = sin z + cos z is entire and therefore analytic on any domain that
+contains γ.
+Then by Cauchy’s integral formula for derivatives, we have that
+                              I
+                                     f(z)           2πi (n)
+                                               dz =     f (z0 ),
+                               γ (z − z0 )
+                                           n+1       n!
+
+where f(z) = sin z + cos z, z0 = −i and n = 2.
+Therefore,
+                       I
+                           sin z + cos z      2πi
+                                      3
+                                         dz =     [sin z + cos z]′′ |z=−i
+                        γ     (z + i)          2!
+                                            = πi [− sin z − cos z]z=−i
+                                            = −πi[sin(−i) + cos(−i)]
+                                            = −πi[cosh 1 − i sinh 1].
+
+
+                                                                                     18 / 27
+Exercise
+Compute the integral                   I
+                                               dz
+                                        γ   z2 (z − 2)
+
+(a) if γ = γ1 is the counterclockwise square with vertices 1 ± i and −1 ± i.
+(b) if γ = γ2 is the clockwise circle with center c2 = 2.5 and radius 1.
+(c) if γ = γ3 is the counterclockwise circle with center −2 and radius 1.
+
+
+
+
+                                                                               19 / 27
+Solution:
+
+
+
+
+Note that z2 (z − 2) = 0 if and only if z = 0, or z = 2. Let z1 = 0 and z2 = 2.
+
+
+
+                                                                                  20 / 27
+                                                                         1
+(a) The simple closed path γ1 encloses z1 = 0 and the function f1 (z) = z−2 is analytic
+    away from z = 2, so by Cauchy’s integral formula for derivatives we have that
+               I                I              I                     
+                                                                   1 ′
+                                                     1
+                     dz               dz            z−2      2πi
+                            =                =          dz =
+                γ z (z − 2)    γ1 z (z − 2)                   1! z − 2 z1 =0
+                   2                2                 2
+                                                 γ1 z
+                                             
+                                         1
+                            = 2πi −
+                                      (z − 2)2 z1 =0
+                                πi
+                            =− .
+                                2
+
+
+
+
+                                                                                          21 / 27
+(b) The simple closed path γ2 encloses z2 = 2 and the function f2 (z) = z12 is analytic
+    away from z = 0, so by Cauchy’s integral formula we have that
+                      I                  I      1                      
+                             dz                 z2                    1
+                          2 (z − 2)
+                                    =−                dz = −2πi
+                       γ z                −γ2 z − 2                   z2 z2 =2
+                                         πi
+                                   =−       .
+                                         2
+
+
+
+
+                                                                                          22 / 27
+(c) The simple closed path γ3 encloses neither z1 , nor z2 , so by Cauchy’s integral
+    theorem we have that
+                            I               I
+                                   dz                dz
+                                          =                   = 0.
+                              γ z (z − 2)     γ3 z (z − 2)
+                                 2                 2
+
+
+
+
+                                                                                       23 / 27
+Application 2-Cauchy’s inequality
+
+
+Theorem
+Let f(z) be an analytic function on a domain D and let Cr be a circle of radius r and
+center z0 contained in D. Let |f(z)| ≤ M on C, where M > 0.
+Then                           I
+                            n!         f(z)          n!   M            n!M
+              |f (z0 )| =
+                (n)
+                                                dz ≤    · n+1 · 2πr = n .
+                           2πi Cr (z − z0 ) n+1      2π r                r
+We call the identity |f(n) (z0 )| ≤ n!M
+                                     rn Cauchy’s inequality.
+
+
+
+
+                                                                                        24 / 27
+Take home message
+
+
+
+Today what we have seen:
+  • Cauchy’s integral formula.
+  • Applications of Cauchy’s integral formula.
+
+
+
+
+                                                 25 / 27
+

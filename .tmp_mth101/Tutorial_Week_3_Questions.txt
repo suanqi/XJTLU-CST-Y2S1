@@ -1,0 +1,107 @@
+ MTH101:                 Tutorial 3
+
+
+Xi’an Jiaotong-Liverpool University, Suzhou
+
+
+
+
+                       MTH101:    Tutorial 3   1/11
+1. Find the real and imaginary part of f if
+(1) f (z) = e −πz .
+(2) f (z) = exp(z 2 ).
+
+
+
+
+                                    MTH101:   Tutorial 3   2/11
+2. (1) Find all solutions of e z = 4 + 3i.
+(2) Compute all values of ln(−2).
+
+
+
+
+                                     MTH101:   Tutorial 3   3/11
+3.Show that cosh z = cosh x cos y + i sinh x sin y , if z = x + iy , x,
+y ∈ R.
+
+
+
+
+                                      MTH101:   Tutorial 3                4/11
+4. Verify that cos x sinh y is a harmonic function.
+
+
+
+
+                                    MTH101:   Tutorial 3   5/11
+5. Find the algebraic representation of the following numbers.
+(1) ln(e i ).
+(2) (1 + i)1−i .
+(3) cos(−2 − i).
+(4) cosh(−1 + 2i).
+
+
+
+
+                                   MTH101:   Tutorial 3          6/11
+6. Solve the following equations.
+(1) ln z = 4 − 3i.
+(2) sin z = 100.
+(3) cosh z = 1.
+
+
+
+
+                                    MTH101:   Tutorial 3   7/11
+7. Describe the paths defined by the following parametrizations
+z(t).
+(1) z(t) = (1 + 2i)t,       (2 ≤ t ≤ 5).
+(2) z(t) = 2 + 4e πit/2 ,    (0 ≤ t ≤ 2).
+
+
+
+
+                                      MTH101:   Tutorial 3        8/11
+8. Find a parametrization for the following descriptions of paths.
+(1) The upper half of the circle {z ∈ C||z − 2 + i| = 2}.
+(2) The parabola y = 1 − 14 x 2 ,   (−2 ≤ x ≤ 2).
+
+
+
+
+                                    MTH101:   Tutorial 3             9/11
+9. Find a parametrization for the counterclockwise oriented path
+γ = γ1 ∪ γ2 ∪ γ3 as depicted in the figure below, where
+    γ1 is the segment joining z1 to z2 ,
+    γ2 is the segment joining z2 to z3 ,
+    γ3 is the upper semicircle with center z0 = 0 and radius
+    R = 2,                                                 I
+z1 = −2, z2 = −3i and z3 = 2. Then compute the integral        zdz.
+                                                           γ
+
+
+
+
+                                    MTH101:   Tutorial 3              10/11
+10. Integrate
+     Z        the following complex functions.
+                                                 1
+(1).     Re z dz, where γ is the parabola y = 1 + (x − 1)2 from
+       γ                                         2
+1 + i Zto 3 + 3i.
+(2).       Im z 2 dz, where γ is the path counterclockwise around the
+       γ
+    Z with vertices 0, 1 and i.
+triangle
+(3)     e z dz, where γ is the shortest path from πi to 2πi.
+      γZ
+
+(4)*.      sec2 z dz, where γ is any path from π/4 to πi/4.
+           γ
+
+
+
+
+                                      MTH101:   Tutorial 3              11/11
+

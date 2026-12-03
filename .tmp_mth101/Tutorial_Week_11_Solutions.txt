@@ -1,0 +1,370 @@
+Tutorial 11
+   MTH101
+Question 1.
+Using Frobenius’ method, find a basis of solutions of the ODE
+
+                             x2 y′′ + 2x3 y′ + (x2 − 2)y = 0.
+
+
+
+
+                                                                1 / 18
+Question 1.
+Find a basis of solutions of the ODE x2 y′′ + 2x3 y′ + (x2 − 2)y = 0.
+Solution.
+The corresponding standard form of this ODE is
+                                      2x2 ′ x2 − 2
+                                 y′′ +   y +          y = 0.
+                                       x         x2
+Since b(x) = 2x2 , c(x) = x2 − 2 are analytic at x = 0. Frobenius’ method can be used.
+There exists a solution of the form
+                                              ∑∞
+                                    y(x) = xr     am xm .
+                                                    m=0
+For this solution
+                                      ∞
+                                      ∑
+                           y′ (x) =         (m + r)am xm+r−1 ,
+                                      m=0
+                                      ∑∞
+                          y′′ (x) =         (m + r)(m + r − 1)am xm+r−2 .
+                                      m=0
+                                                                                         2 / 18
+Question 1. Find a basis of solutions of the ODE x2 y′′ + 2x3 y′ + (x2 − 2)y = 0.
+Solution.
+Substitution into the initial ODE yields the following equation
+                    ∞
+                    ∑                                            ∞
+                                                                 ∑
+                        (m + r)(m + r − 1)am xm+r + 2                 (m + r)am xm+r+2
+                    m=0                                          m=0
+                           ∞
+                           ∑                     ∞
+                                                 ∑
+                      +          am xm+r+2 − 2         am xm+r = 0.
+                           m=0                   m=0
+
+The coefficient of xr is
+                  r(r − 1)a0 − 2a0 = (r2 − r − 2)a0 = (r − 2)(r + 1)a0 .
+Assuming that a0 ̸= 0, the roots to the indicial equation are r1 = 2, r2 = −1, indicating
+Case 3 and two solutions of the form
+                                               ∞
+                                               ∑               ∞
+                                                               ∑
+                                 y1 (x) = x2         am xm =         am xm+2 ,
+                                               m=0             m=0
+                                                           ∞
+                                                           ∑
+                                 y2 (x) = ky1 (x) ln x +         Am xm−1 .
+                                                           m=0
+                                                                                            3 / 18
+Question 1. Find a basis of solutions of the ODE x2 y′′ + 2x3 y′ + (x2 − 2)y = 0.
+Solution.
+                 ∑
+Substituting y1 = ∞
+                  m=0 am x
+                          m+2 in to the ODE we obtain
+
+                                       ∞
+                                       ∑                                     ∞
+                                                                             ∑
+                                             (m + 2)(m + 1)am xm+2 + 2           (m + 2)am xm+4
+                                       m=0                                   m=0
+                                              ∞
+                                              ∑                   ∞
+                                                                  ∑
+                                         +          am xm+4 − 2         am xm+2 = 0
+                                              m=0                 m=0
+         ∞
+         ∑ (                                              )
+    =⇒         [(m + 4)(m + 3) − 2]am+2 + [2(m + 2) + 1]am xm+4
+         m=0
+
+                                       + (2a0 − 2a0 )x2 + (6a1 − 2a1 )x3 = 0.
+So a1 = 0, we may choose a0 = 1, and have
+                                       2m + 5              2m + 5
+                         am+2 = −                am = −                am
+                                    m2 + 7m + 10        (m + 2)(m + 5)
+                                    (                   )
+                                          x2   9x4
+                  =⇒     y1 (x) = x2 1 −     +     − ··· .
+                                          2    56
+                                                                                                  4 / 18
+Question 1. Find a basis of solutions of the ODE x2 y′′ + 2x3 y′ + (x2 − 2)y = 0.
+Solution.
+For y2 (x), we try k = 0. If this leads to a y2 with A0 ̸= 0, then y2 is linearly independent
+from y1 . Substituting y2 into the ODE we get
+                  ∞
+                  ∑                               ∞
+                                                  ∑
+                      (m − 1)(m − 2)Am xm−1 + 2         (m − 1)Am xm+1
+                  m=0                             m=0
+                                                 ∞
+                                                 ∑                   ∞
+                                                                     ∑
+                                             +         Am xm+1 − 2         Am xm−1 = 0
+                                                 m=0                 m=0
+                    ∞
+                    ∑ (                                        )
+             =⇒           [(m + 1)m − 2]Am+2 + [2(m − 1) + 1]Am xm+1
+                    m=0
+
+                                             + (2A0 − 2A0 )x−1 + (0 − 2A1 ) = 0.
+So A1 = 0, we may choose A0 = 1, and have
+                                      2m − 1               2m − 1
+                          Am+2 = −              Am = −                Am
+                                     m2 + m − 2        (m + 2)(m − 1)
+                                      (                   )
+                                            x2   3x4
+                   =⇒     y2 (x) = x−1 1 −     +     − ··· .
+                                            2     8                                             5 / 18
+Question 1. Find a basis of solutions of the ODE x2 y′′ + 2x3 y′ + (x2 − 2)y = 0.
+Solution (Another method for finding second solution).
+We use reduction of order method. Let y2 (x) = uy1 is a solution to ODE. Then we put it
+into ODE, we have
+
+                                 x2 y′′2 + 2x3 y′2 + (x2 − 2)y2 = 0,
+
+and note that
+
+                                    y′2 = u′ y1 + uy′1
+                                    y′′2 = u′′ y1 + 2u′ y′1 + uy′′1 .
+
+Then
+
+                x2 (u′′ y1 + 2u′ y′1 + uy′′1 ) + 2x3 (u′ y1 + uy′1 ) + (x2 − 2)uy1 = 0.
+
+
+                                                                                          6 / 18
+Question 1 (cont’d)
+After rewriting, we have
+
+            (x2 y1 )u′′ + (2x2 y′1 + 2x3 y1 )u′ + (x2 y′′1 + 2x3 y′1 + (x2 − 2)y1 )u = 0,
+
+here, due to y1 is a solution to ODE, we have
+
+                                x2 y′′1 + 2x3 y′1 + (x2 − 2)y1 = 0.
+
+Thus,
+
+                              (x2 y1 )u′′ + (2x2 y′1 + 2x3 y1 )u′ = 0.
+
+Let U = u′ , so
+                                                               U′    2x2 y′1 + 2x3 y1
+            (x2 y1 )U′ + (2x2 y′1 + 2x3 y1 )U = 0,    =⇒          =−
+                                                               U           x2 y1
+
+                                                                                            7 / 18
+Question 1 (cont’d)
+Integrating on both side, we have
+                      ∫ ′        ∫          ∫
+                         U         1          2x2 y′1 + 2x3 y1
+                            dx =     dU = −                    dx,
+                         U         U                x2 y1
+so,
+                                                                 −2        2       2   1
+                    ln U = −2 ln y1 − x2 ,    =⇒     U = eln y1 −x = e−x                   .
+                                                                                       y21
+Since U = u′ , so
+                                 ∫            ∫            ∫
+                                      ′                              2   1
+                            u=       u dx =       U dx =       e−x           dx,
+                                                                         y21
+where
+                                         (                )
+                                              x2 9x4
+                              y1 (x) = x2 1 −   +    − ··· .
+                                              2   56
+                                                                                               8 / 18
+Question 1 (cont’d)
+
+
+So
+                                                    ∫
+                                                          2     1
+                            y2 (x) = uy1 = y1 (x)       e−x             dx.
+                                                              y21 (x)
+
+So the general solution is y(x) = C1 y1 (x) + C2 y2 (x). [In this question, the request is to
+finding basis, so y1 and y2 if you get is enough.]
+
+
+
+
+                                                                                                9 / 18
+Question 2.
+Using Frobenius’ method, find a basis of solutions of the ODE
+
+                             x2 y′′ + 6xy′ + (4x2 + 6)y = 0.
+
+
+
+
+                                                                10 / 18
+Question 2. Find a basis of solutions of the ODE x2 y′′ + 6xy′ + (4x2 + 6)y = 0.
+Solution.
+The corresponding standard form of this ODE is
+                                       6      4x2 + 6
+                                 y′′ + y′ +           y = 0.
+                                       x        x2
+Since b(x) = 6, c(x) = 4x2 + 6 are analytic at x = 0, Frobenius’ method can be used.
+There exists a solution of the form
+                                               ∞
+                                               ∑
+                                     y(x) = xr     am xm .
+                                               m=0
+For this solution
+                                   ∞
+                                   ∑
+                        y′ (x) =       (m + r)am xm+r−1 ,
+                                   m=0
+                                   ∑∞
+                       y′′ (x) =       (m + r)(m + r − 1)am xm+r−2 .
+                                   m=0
+                                                                                       11 / 18
+Question 2. Find a basis of solutions of the ODE x2 y′′ + 6xy′ + (4x2 + 6)y = 0.
+Solution.
+Substitution into the initial ODE yields the following equation
+                     ∞
+                     ∑                                          ∞
+                                                                ∑
+                           (m + r)(m + r − 1)am xm+r + 6              (m + r)am xm+r
+                     m=0                                        m=0
+                                         ∞
+                                         ∑                      ∑∞
+                                    +4         am xm+r+2 + 6           am xm+r = 0.
+                                         m=0                    m=0
+
+The coefficient of xr is
+              r(r − 1)a0 + 6ra0 + 6a0 = (r2 + 5r + 6)a0 = (r + 2)(r + 3)a0 .
+Assuming that a0 ̸= 0, the roots to the indicial equation are r1 = −2, r2 = −3, indicating
+Case 3 and two solutions of the form
+                                               ∞
+                                               ∑               ∞
+                                                               ∑
+                               y1 (x) = x−2          am xm =         am xm−2 ,
+                                               m=0             m=0
+                                                         ∞
+                                                         ∑
+                               y2 (x) = ky1 (x) ln x +         Am xm−3 .
+                                                         m=0
+                                                                                         12 / 18
+Question 2. Find a basis of solutions of the ODE x2 y′′ + 6xy′ + (4x2 + 6)y = 0.
+Solution.
+                 ∑
+Substituting y1 = ∞
+                  m=0 am x
+                          m−2 into the ODE we obtain
+
+                             ∞
+                             ∑                                   ∞
+                                                                 ∑
+                                 (m − 2)(m − 3)am xm−2 + 6           (m − 2)am xm−2
+                             m=0                                 m=0
+                                               ∞
+                                               ∑                 ∑∞
+                                          +4         am xm + 6         am xm−2 = 0
+                                               m=0               m=0
+               ∞
+               ∑ (                                )
+         =⇒          [m(m − 1) + 6m + 6]am+2 + 4am xm
+               m=0
+
+                               +(6a0 − 12a0 + 6a0 )x−2 + (2a1 − 6a1 + 6a1 )x−1 = 0.
+So a1 = 0, we may choose a0 = 1, and have
+                                     4                       4
+                  am+2 = −                     am = −                am
+                             m(m − 1) + 6m + 6        (m + 2)(m + 3)
+                              (                    )
+                                   2      2             sin(2x)
+                  y1 (x) = x−2 1 − x2 + x4 − · · · =            .
+                                   3     15               2x3
+                                                                                      13 / 18
+Question 2. Find a basis of solutions of the ODE x2 y′′ + 6xy′ + (4x2 + 6)y = 0.
+Solution.
+For y2 (x), we try k = 0. If this leads to a y2 with A0 ̸= 0, then y2 is linearly independent
+from y1 . Substituting y2 into the ODE we get
+                              ∞
+                              ∑                                   ∞
+                                                                  ∑
+                                  (m − 3)(m − 4)Am xm−3 + 6           (m − 3)Am xm−3
+                              m=0                                 m=0
+                                              ∞
+                                              ∑                   ∑∞
+                                         +4         Am xm−1 + 6         Am xm−3 = 0
+                                              m=0                 m=0
+              ∞
+              ∑ (                                            )
+       =⇒           [(m − 1)(m − 2) + 6(m − 1) + 6]Am+2 + 4Am xm−1
+              m=0
+
+                              +(12A0 − 18A0 + 6A0 )x−3 + (6A1 − 12A1 + 6A1 )x−2 = 0.
+We may choose A0 = 1 and A1 = 0, and have
+                                      −4                          −4
+               Am+2 =                                  Am =                Am
+                        (m − 1)(m − 2) + 6(m − 1) + 6       (m + 1)(m + 2)
+                                   (                    )
+                                             2              cos(2x)
+               =⇒      y2 (x) = x−3 1 − 2x2 + x4 − · · · =          .
+                                             3                x3                                14 / 18
+Question 2 (Cont’d)
+
+
+
+
+How about the reduction of order method for finding the second solution ?
+
+
+
+
+                                                                            15 / 18
+Question 2 (Cont’d)
+As before, we use y2 = uy1 , and
+                                    y′2 = u′ y1 + uy′1
+                                    y′′2 = u′′ y1 + 2u′ y′1 + uy′′1 .
+we then have
+                                 x2 y′′2 + 6xy′2 + (4x2 + 6)y2 = 0,
+which gives
+                x2 (u′′ y1 + 2u′ y′1 + uy′′1 ) + 6x(u′ y1 + uy′1 ) + (4x2 + 6)uy1 = 0.
+So
+               (x2 )u′′ + (2x2 y′1 + 6xy1 )u′ + (x2 y′′1 + 6xy′1 + (4x2 + 6)y1 )u = 0.
+
+                                                                                         16 / 18
+Question 2 (Cont’d)
+Since y1 is a solution to ODE, definitely, we have
+                                  x2 y′′1 + 6xy′1 + (4x2 + 6)y1 = 0,
+so
+                                  (x2 )u′′ + (2x2 y′1 + 6xy1 )u′ = 0.
+Then
+                                           ∫                  ∫                ∫
+        u′′     2x2 y′1 + 6xy1                     u′′            1                2x2 y′1 + 6xy1
+            = −                    =⇒                  dx =          du′ = −                      dx.
+        u′             x2                          u′             u′                      x2
+So
+                            ∫                  ∫                         ∫
+                     ′                              y1                       sin(2x)
+                 ln u = −        2y′1 dx − 6           dx = −2y1 − 6                 dx,
+                                                    x                          2x4
+where
+                                                       sin(2x)
+                                          y1 (x) =             .
+                                                         2x3                                            17 / 18
+Question 2 (Cont’d)
+Therefore,
+                                       ∫
+                 ′     sin(2x)                  sin(2x)
+             ln u = −2         −6                       dx := p(x),
+                         2x3                      2x4
+so
+                                         ∫               ∫
+             ′       p(x)                        ′
+             u =e             =⇒    u=          u dx =       ep(x) dx.
+
+In turn,
+                                            ∫
+                            y2 = uy1 = y1        ep(x) dx.
+
+
+
+                                                                         18 / 18
+

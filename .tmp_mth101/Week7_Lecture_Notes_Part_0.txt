@@ -1,0 +1,274 @@
+Additional reading material Introduction
+   to ordinary differential equations
+             MTH101: ODE brief intro
+Definition
+Most of the natural phenomena involving rates of change (for example, the motion of
+fluids, the flow of current in electric circuits, the dissipation of heat in solid objects) can
+be expressed in mathematical terms. Equations containing derivatives are called
+differential equations. A differential equation that describes a physical process is often
+called a mathematical model of that process.
+
+
+
+
+                                                                                                  1 / 16
+Classification of differential equations
+Definition
+If only ordinary derivatives appear in the differential equation, it is called an ordinary
+differential equation (often abbreviated as ”ODE”). If partial derivatives are included, the
+equation is called a partial differential equation (often abbreviated as ”PDE”).
+For example, if L, R, C and E are scalar functions, the equation
+                             d 2 Q(t)        dQ(t)
+                      L(t)         2
+                                      + R(t)       + C (t)Q(t) = E (t)
+                                dt            dt
+is an ordinary differential equation. An example of a partial differential equation you have
+seen in your course on multivariable calculus is
+                                        ∂ 2 u(x, t)   ∂ 2 u(x, t)
+                                   a2               =             ,
+                                            ∂x 2          ∂t 2
+where a is a constant.
+                                                                                               2 / 16
+Classification of differential equations
+
+Definition
+Let n ∈ N. We call a differential equation an nth order differential equation, or an
+ordinary differential equation of the nth order if the highest derivative in the differential
+equation is of order n. Note that any nth order ordinary differential equation can be
+written as
+                              F (t, y (t), y 0 (t), . . . , y (n) (t)) = 0,
+where y is the solution to the differential equation and F : Rn+1 → R is a function.
+For example,
+                              y 000 (t) + 2y 00 (t) + y (t)y 0 (t) = t 4
+is a third order differential equation for solution y . For notational convenience we often
+write ” y ” instead of ” y (t).”
+
+                                                                                                3 / 16
+Classification of Differential Equations
+
+Definition
+The ordinary differential equation F (t, y , y 0 , . . . , y (n) ) = 0 is said to be linear if F is a
+linear function in terms of y , y 0 , . . . , y (n) . Otherwise, the equation is nonlinear. Note that
+any linear ordinary equation of order n can be written as
+
+                        a0 (t)y (n) + a1 (t)y (n−1) + · · · + an (t)y = g (t),
+
+where a0 , . . . , an and g are scalar functions.
+For example, y 00 + y = t is a linear ordinary differential equation and y 000 + 2y 00 + yy 0 = t 4
+is a nonlinear ordinary differential equation.
+
+
+                                                                                                        4 / 16
+Definition
+A solution of an ordinary differential equation y (n) = f (t, y , y 0 , . . . , y (n−1) ) on an interval
+(a, b) is a function φ such that φ0 , φ00 , . . . , φ(n) exist and satisfy
+                                       h                                   i
+                          φ(n) (t) = f t, φ(t), φ0 (t), . . . , φ(n−1) (t)
+
+for every t ∈ (a, b).
+For example, φ(t) = e t satisfies the ordinary differential equation y 0 = y (because
+φ0 (t) = e t ) and thus is a solution to this differential equation.
+
+
+
+
+                                                                                                           5 / 16
+Solutions to first order ordinary differential
+equations
+Homogeneous linear ODEs:
+                                                              R
+                              y 0 = p(x)y =⇒ y = Ce               p(x) dx
+                                                                              .
+
+Nonhomogeneous linear ODEs:
+                                               R
+                                                             Z       R
+                                                                                                   
+              y 0 + p(x)y = r (x) =⇒ y = e −       p(x) dx
+                                                                  e       p(x) dx
+                                                                                    r (x) dx + C       .
+
+
+Nonlinear differential equations are relatively complicated. However, people have
+discovered several tricks to solve certain types of nonlinear first order ordinary differential
+equations.
+Separable ODEs(See section 1.3 for details):
+                                           Z             Z
+                     g (y )y 0 = f (x) =⇒     g (y ) dy = f (x) dx + C .
+                                                                                                           6 / 16
+                                      2
+• Exact ODEs When ∂M   ∂N    ∂ u
+                  ∂y = ∂x = ∂x∂y , we have
+
+                      M(x, y )dx + N(x, y )dy = 0 =⇒ u(x, y ) = C .
+
+  See section 1.4 for details.
+• Bernoulli equations Nonlinear ODEs
+
+                                    y 0 + p(x)y = g (x)y a
+
+  which can be reduced to linear ODEs
+
+                                 u 0 + (1 − a)pu = (1 − a)g
+
+  by defining u = y 1−a . See section 1.5 for details.
+
+
+
+                                                                      7 / 16
+Second order ODEs – Reduction of the order
+Case I: F (x, y 0 , y 00 ) = 0.
+Example
+Solve 2xy 00 = 3y 0 .
+Solution: Let z = y 0 . Then
+                                                  2xz 0 = 3z.
+Separation of variables gives
+                                                  dz    3
+                                                     =    dx.
+                                                   z   2x
+Integrating both sides gives
+                                              3                        3
+                                   ln |z| =     ln |x| + C =⇒ z = C1 x 2 ,
+                                              2
+so
+                                                 3       2     5
+                                  y 0 = z = C1 x 2 =⇒ y = C1 x 2 + C2 .
+                                                         5
+                                                                             8 / 16
+Case II: F (y , y 0 , y 00 ) = 0.
+
+Example
+yy 00 = 3y 02
+Solution: Let z = y 0 . By the chain rule, we have that
+                                                dz
+                                       y 00 =      · y 0,
+                                                dy
+so
+                                           dz
+                                       y      z = 3z 2 ,
+                                           dy
+which is a 1st order linear differential equation. Separation of variables now gives
+                                           dz   dy
+                                              =3 .
+                                           z     y
+
+
+                                                                                       9 / 16
+Integrating both sides, we get
+
+                           ln |z| = 3 ln |y | + C =⇒ z = C1 y 3 ,
+
+so
+                                            dy
+                                  z = y0 =     = C1 y 3 .
+                                            dx
+Separation of variables and consequently integrating both sides then gives
+                                          dy
+                                             = C1 dx
+                                          y3
+                                     1
+                                 =⇒ − y −2 = C1 x + C2
+                                     2
+                                                  1
+                                    =⇒ y 2 =           .
+                                             C1 x + C2
+
+
+
+                                                                             10 / 16
+Case III: If one solution is known
+Let y1 be a solution of the 2nd-order linear homogeneous ODE
+
+                                  y 00 + p(t)y 0 + q(t)y = 0.
+
+
+Then                                                              R
+                                                             e−       p(t)dt
+                                                         Z
+                         y2 (t) = v (t)y1 (t) = y1 (t)                         dt
+                                                                  y12
+is a solution as well.
+Example
+Find a second solution y2 of (sin t)y 00 − 2(cos t)y 0 − (sin t)y = 0, using that y1 = cos t is
+a solution.
+Solution: First rewrite the equation as
+
+                                  y 00 − 2(cot t)y 0 − y = 0.
+
+                                                                                                  11 / 16
+Then
+                                                               R
+                                                          e−       p(t)dt
+                                                      Z
+                      y2 (t) = v (t)y1 (t) = y1 (t)                         dt
+                                                               y12
+                                          1 − cos2 t
+                                      Z
+                            = cos t                  dt
+                                            cos2 t
+                                      Z                     Z
+                                             2
+                            = cos t       sec tdt − cos t          dt
+
+                            = cos t tan t − t cos t = sin t − t cos t.
+
+
+See Section 2.1 for more details on solutions of second order ODEs.
+
+
+
+
+                                                                                 12 / 16
+2nd order homogeneous linear ODEs with constant coefficients:
+Solve
+                                    ay 00 + by 0 + cy = 0.                                 (1)
+
+Choose y (t) = e rt as a solution. If y = e rt , then ar 2 + br + c = 0. (We call this equation
+the characteristic equation of (1)). √We get that
+  • if b 2 − 4ac 6= 0, then r = −b± 2a b 2 −4ac
+                                                =: r± and there exist constants c+ , c− such
+     that
+                                       y = c+ e r+ t + c− e r− t ,
+     which if b 2 − 4ac < 0 can be rewritten as
+                                y = c+ e αt sin βt + c− e αt cos βt,
+               1                       b
+    where β = 2a |b 2 − 4ac| and α = − 2a .
+        2
+  • if b − 4ac = 0, then (1) has one multiple root r and there exist constants c1 , c2
+    such that
+                                    y = c1 e rt + c2 te rt .
+
+                                                                                              13 / 16
+Application – A mass-spring system
+
+
+
+
+The motion y of the spring can be modeled by the equation
+                                  my 00 + cy 0 + ky = 0,
+where m > 0 is the mass and c and k are positive constants. Here my 00 is the force of
+inertia, cy 0 is the damping force and ky is the spring force.
+                                                                                         14 / 16
+Case 1. c = 0 (Undamped simple harmonic motion):
+
+                                       y = c1 cos βt + c2 sin βt.
+
+
+
+
+Case 2. c 2 − 4mk > 0 (Overdamping): y = c1 e r1 t + c2 e r2 t .
+Case 3. c 2 − 4mk = 0 (Critical damping): y = (c1 + c2 t)e −rt .
+
+
+
+
+                                                                    15 / 16
+Case 4. c 2 − 4mk < 0 (Underdamping):
+
+                              y = c1 e −αt cos βt + c2 e −αt sin βt.
+
+
+
+
+                                                                       16 / 16
+

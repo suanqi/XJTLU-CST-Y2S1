@@ -1,0 +1,494 @@
+Power series representation of analytic
+               functions
+              MTH101: Lecture 9
+Last lecture
+
+
+
+Last lecture we have seen:
+  • Cauchy’s integral formula.
+  • Applications of Cauchy’s integral formula.
+
+
+
+
+                                                 1 / 31
+Overview
+
+
+
+1. Power series
+
+
+2. Power series representations of analytic functions
+
+
+
+
+                                                        2 / 31
+Power Series
+Definition
+The series
+                                        ∞
+                                        X
+                                              an (z − z0 )n
+                                        n=0
+
+is called a power series in powers of z − z0 with coefficients an .
+
+Theorem (Convergence of power series)
+                        P
+                        ∞
+ (i) The power series         an (z − z0 )n converges at the center z = z0 .
+                        n=0
+(ii) If the series converges for z = z1 ̸= z0 then it converges for all z ∈ C for which
+     |z − z0 | < |z1 − z0 |.
+(iii) If the series does not converge for z = z2 then it does not converge for any z for
+      which |z − z0 | > |z2 − z0 |.
+                                                                                           3 / 31
+4 / 31
+Corollary
+For each power series
+                                       ∞
+                                       X
+                                             an (z − z0 )n ,
+                                       n=0
+
+there exists a number R ≥ 0, called the radius of convergence, such that
+ (i) the series converges for all z for which |z − z0 | < R,
+(ii) for all z for which |z − z0 | > R, the series does not converge and
+(iii) for any z ∈ {z ∈ C : |z − z0 | = R} the power series may converge or not.
+Remark: We call the set {z ∈ C : |z − z0 | < R} the disk of convergence.
+
+
+
+
+                                                                                  5 / 31
+6 / 31
+Theorem (Radius of convergence R)
+                          P
+                          ∞
+Consider a power series         an (z − z0 )n . Let
+                          n=0
+
+                                            an+1
+                                         lim     = L∗ .
+                                        n→∞  an
+
+Then the radius of convergence of the power series is given by
+                                                      1
+                                               R=        ,
+                                                      L∗
+where we define R = ∞ if L∗ = 0 and R = 0 if L∗ = ∞.
+
+
+
+
+                                                                 7 / 31
+Example
+Find the radius of convergence and the disk of convergence of
+                               ∞
+                               X (3n)!
+                                             (z + 2 − i)n .
+                                     (n!)3
+                               n=0
+
+
+
+
+                                                                8 / 31
+Example
+Find the radius of convergence and the disk of convergence of
+                                 ∞
+                                 X (3n)!
+                                               (z + 2 − i)n .
+                                       (n!)3
+                                 n=0
+
+
+
+Solution:
+Let an = (3n)!
+          (n!)3
+                for n ∈ N and z0 = −2 + i. Then
+
+                           an+1     (3n + 3)! (n!)3
+                                =
+                            an     [(n + 1)!]3 (3n)!
+                                  (3n + 3)(3n + 2)(3n + 1)
+                                =                          ,
+                                           (n + 1)3
+
+
+                                                                9 / 31
+so
+                                      an+1
+                                   lim     = 27,
+                                  n→∞  an
+                                                      1
+which means that the radius of convergence is R = 27     and the disk of convergence is
+                                                       
+                                                     1
+                               z ∈ C : |z + 2 − i| <      .
+                                                     27
+
+
+
+
+                                                                                          10 / 31
+Theorem (Radius of convergence R)
+                          P
+                          ∞
+Consider a power series         an (z − z0 )n . Let
+                          n=0
+                                                p
+                                          lim   n
+                                                  |an | = L̃.
+                                         n→∞
+
+Then the radius of convergence of the power series is given by
+                                                      1
+                                                R=       ,
+                                                      L̃
+
+where we define R = ∞ if L̃ = 0 and R = 0 if L̃ = ∞.
+
+
+
+
+                                                                 11 / 31
+Example
+Find the radius of convergence and the disk of convergenceof
+                               ∞
+                               X        5n
+                                               (z + i)n .
+                                     (1 + 2i)n
+                               n=0
+
+
+
+
+                                                               12 / 31
+Solution:
+           5n
+Let an = (1+2i)n and z0 = −i. Then
+
+                                 s
+                       p                5n          5      √
+                       n
+                         |an | = n             =          = 5,
+                                     (1 + 2i)n   |1 + 2i|
+
+so                                         p        √
+                                     lim   n
+                                             |an | = 5,
+                                     n→∞
+
+so the radius of convergence is R = √15 and the the disk of convergence is
+                                                         
+                                                    1
+                                  z ∈ C : |z + i| < √         .
+                                                      5
+
+
+
+
+                                                                             13 / 31
+Power series representations of analytic functions
+
+Theorem
+Suppose that a function f(z) is given by a power series
+                                             ∞
+                                             X
+                                    f(z) =         an (z − z0 )n
+                                             n=0
+
+with radius of convergence R > 0. Then
+  • f(z) is analytic on the set {z ∈ C : |z − z0 | < R},
+             P∞
+  • f′ (z) = n=1   nan (z − z0 )n−1 ,
+                     P
+  • F(z) = F(z0 ) + ∞        an
+                        n=0 n+1 (z − z0 )
+                                          n+1 if F is an antiderivative of f and
+
+  • all these series are convergent on {z ∈ C : |z − z0 | < R}.
+
+
+                                                                                   14 / 31
+Taylor Series
+Theorem
+Let f(z) be analytic on a disk D = {z ∈ C : |z − z0 | < R}, R > 0. Then f can be uniquely
+represented as a power series
+                                             ∞
+                                             X
+                                    f(z) =         an (z − z0 )n ,
+                                             n=0
+
+which is convergent on the set {z ∈ C : |z − z0 | < R}. We have
+                                                      I
+                                 1 (n)         1              f(z)
+                          an =      f (z0 ) =                          dz,
+                                 n!           2πi       γ (z − z0 )n+1
+
+ where γ is any counterclockwisely (positively) oriented simple closed path in the domain
+D that contains z0 in its interior.
+The power series is called the Taylor series of f(z) with center z0 . If z0 = 0 it is also
+called the Maclaurin series of f(z).
+                                                                                             15 / 31
+Remark
+If R is the largest number for which the function f(z) is analytic on
+
+                                    {z ∈ C : |z − z0 | < R},
+
+then there exists at least one point, z∗ , in
+
+                                    {z ∈ C : |z − z0 | = R},
+
+at which f(z) is not analytic.
+We call z∗ a singular point of f(z).
+
+
+
+
+                                                                        16 / 31
+Some important Taylor series
+The geometric series
+                                  X   ∞
+                             1
+                                =   zn ,    if |z| < 1.
+                            1−z
+                                      n=0
+The radius of convergence is R = 1.
+ 1                        ∗
+1−z has a singular point z = 1.
+
+
+
+
+                                                          17 / 31
+The exponential series
+                                    ∞
+                                    X
+                               z      1
+                              e =              zn ,   for all z ∈ C.
+                                          n!
+                                    n=0
+
+ez is entire and its radius of convergence is ∞.
+
+
+
+
+                                                                       18 / 31
+The logarithm
+The function Ln (1 + z) is analytic on the set
+
+                          C \ {Im(z + 1) = 0, Re(z + 1) ≤ 0}.
+
+The function has infinitely many singular points on the half-line
+{z = x + iy ∈ C : y = 0, x ≤ −1}.
+
+
+
+
+If we choose z0 = 0 as the center of the Taylor series, then z∗ = −1 is the point nearest
+to z0 = 0 at which the function is not analytic.
+
+                                                                                            19 / 31
+Thus, the radius of convergence is
+
+                                R = |z0 − z∗ | = |0 − 1| = 1,
+
+and the Taylor series of Ln (1 + z) is convergent for |z − z0 | < R, that is for |z| < 1 :
+                                      ∞
+                                      X (−1)n−1
+                       Ln (1 + z) =                zn ,   for |z| < 1.
+                                              n
+                                      n=1
+
+
+
+
+                                                                                             20 / 31
+The sine and the cosine function
+The functions cos z and sin z are entire functions.
+We have that
+                                   ∞
+                                   X   (−1)n 2n
+                          cos z =            z , for all z ∈ C,
+                                       (2n)!
+                                   n=0
+
+and
+                                ∞
+                                X   (−1)n 2n+1
+                        sin z =             z  ,      for all z ∈ C.
+                                  (2n + 1)!
+                               n=0
+
+So both the Taylor series of cos z and the Taylor series of sin z have ∞ as their radius of
+convergence.
+
+
+
+
+                                                                                              21 / 31
+The hyperbolic sine and cosine function
+The functions cosh z and sinh z are entire functions.
+We have that
+                                   X∞
+                                         1 2n
+                         cosh z =            z , for all z ∈ C,
+                                       (2n)!
+                                    n=0
+
+and
+                                  ∞
+                                  X         1
+                       sinh z =                   z2n+1 ,   for all z ∈ C.
+                                        (2n + 1)!
+                                  n=0
+
+So both the Taylor series of cosh z and the Taylor series of sinh z have ∞ as their radius
+of convergence.
+
+
+
+
+                                                                                             22 / 31
+Remark
+In general it can be very difficult to write a Taylor series by directly computing the
+coefficients using the formula
+                                               f(n) (z0 )
+                                        an =              .
+                                                  n!
+Alternatively, you can try to manipulate a Taylor series you already know.
+
+
+
+
+                                                                                         23 / 31
+Example
+Find the Taylor series with center z0 = 0 of
+                                                 1
+                                      f(z) =          ,
+                                               2 + z2
+and find its radius of convergence.
+
+
+
+
+                                                          24 / 31
+Solution
+We know that
+                                               ∞
+                                               X
+                                          1
+                                             =   zn
+                                         1−z
+                                              n=0
+
+and that this series is convergent if |z| < 1.
+So
+                                          !              
+                                                               ∞     
+                      1      1      1          1   1       1X     z2 n
+           f(z) =          =                =            =      −
+                   2 + z2    2 1 + z2          2 1− − z2     2      2
+                                     2                2     n=0
+                                ∞
+                              1 X (−1)n 2n
+                          =            z ,
+                              2     2n
+                               n=0
+
+                      2
+which converges for − z2 < 1.
+
+
+                                                                           25 / 31
+So the Taylor series of f with center 0 is
+                                       ∞
+                                       X (−1)n                       √
+                                1
+                     f(z) =          =         z2n ,   where |z| <       2
+                              2 + z2      2n+1
+                                       n=0
+                                        √
+and its radius of convergence is R =         2.
+Remark
+                                                           √              √
+Note that f(z) is not analytic at the singular points z1 = 2i and z2 = − 2i, that both
+z1 and z2 are the nearest points to z0 at which the function f(z) is not analytic and that
+                                                           √
+                              R = |z0 − z1 | = |z0 − z2 | = 2.
+
+
+
+
+                                                                                         26 / 31
+27 / 31
+Example
+Write the Taylor series with center z0 = 3 of
+
+                                        f(z) = ez
+
+and find its radius of convergence.
+
+
+
+
+                                                    28 / 31
+Solution
+The function f(z) is entire and for any center z0 the radius of convergence of the
+corresponding Taylor series is +∞. Proving this is left as an exercise.
+We already know that
+                                    ∞
+                                    X
+                                z       1 n
+                               e =         z , for all z ∈ C.
+                                        n!
+                                       n=0
+
+So
+                                                              ∞
+                                                              X
+                        z       z−3+3           3 z−3     3     1
+                       e =e                 =e e        =e               (z − 3)n
+                                                                    n!
+                                                              n=0
+                                ∞ 3
+                                X e
+                            =              (z − 3)n ,   for all z ∈ C.
+                                      n!
+                                n=0
+
+
+
+
+                                                                                     29 / 31
+Exercise: Find the Taylor series for
+                                                 1
+                                       f(z) =
+                                                1−z
+around z = 5. Give the radius of convergence.
+
+
+
+
+                                                      30 / 31
+Take home message
+
+
+
+Today what we have seen:
+  • Power series.
+  • Power series representations of analytic functions.
+  • Taylor series and Maclaurin series.
+
+
+
+
+                                                          31 / 31
+

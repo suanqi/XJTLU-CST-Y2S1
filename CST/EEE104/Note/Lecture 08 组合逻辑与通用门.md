@@ -40,13 +40,13 @@ course: EEE104 Digital Electronics (I)
 
 - **NAND 与 NOR 是通用门**：能实现任何其它逻辑功能（NOT、AND、OR 足以实现任何布尔函数）。
 
-| 目标功能 | 用 NAND | 用 NOR |
-|---|---|---|
-| 非门 NOT | 1 个（两输入短接） | 1 个（两输入短接） |
-| 与门 AND | 2 个（NAND+反相） | 3 个 |
-| 或门 OR | 3 个（$\overline{\bar A\,\bar B}=A+B$） | 2 个（NOR+反相） |
-| 或非 NOR | 4 个 | — |
-| 与非 NAND | — | 4 个 |
+| 目标功能    | 用 NAND                               | 用 NOR       |
+| ------- | ------------------------------------ | ----------- |
+| 非门 NOT  | 1 个（两输入短接）                           | 1 个（两输入短接）  |
+| 与门 AND  | 2 个（NAND+反相）                         | 3 个         |
+| 或门 OR   | 3 个（$\overline{\bar A\,\bar B}=A+B$） | 2 个（NOR+反相） |
+| 或非 NOR  | 4 个                                  | —           |
+| 与非 NAND | —                                    | 4 个         |
 
 ![[EEE104/Note/assets/L08-p08.png|520]]
 > ▲ NAND 搭非门、与门（第二个 NAND 消除第一个的反相）
