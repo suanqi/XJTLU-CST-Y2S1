@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CST/EEE104/Note/Lecture 16 同步计数器.md",
+                "file": "CST/MTH101/Note/00 MTH101 期末复习总览.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lecture 16 同步计数器"
+              "title": "00 MTH101 期末复习总览"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 371.5383834838867
+    "width": 371.5383834838867,
+    "collapsed": true
   },
   "right": {
     "id": "c16c3722a219e0da",
@@ -230,6 +231,7 @@
   },
   "active": "3110a272bb4d91fa",
   "lastOpenFiles": [
+    "CST/EEE104/Note/Lecture 16 同步计数器.md",
     "CST/EEE104/Lecture/Lecture20g.pdf",
     "CST/EEE104/Final Exam/544.2025-2026_EEE104_R_S1.pdf",
     "CST/EEE104/Final Exam/543.2025-2026_EEE104_F_S1.pdf",
@@ -254,7 +256,6 @@
     "CST/MTH101/Note/Week 06 奇点分类与留数定理.md",
     "CST/MTH101/Note/Week 04 柯西定理与积分公式.md",
     "CST/MTH101/Note",
-    "CST/MTH101/新建文件夹",
     "CST/EEE104/Note/Lecture 19 双向移位寄存器与移位计数器.md",
     "CST/EEE103/Note/Week7 RC与RL电路.md",
     "CST/EEE103/Note/Week9 正弦稳态分析.md",
