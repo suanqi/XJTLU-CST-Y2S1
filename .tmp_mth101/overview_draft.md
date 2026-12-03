@@ -29,8 +29,8 @@ course: MTH101 Engineering Mathematics I
 | 6 | 奇点、零点与留数积分 | 留数定理求积分 | [[Week 06 奇点分类与留数定理]] |
 | 7 | 拉普拉斯变换入门 | 求 L、L⁻¹、解 IVP | [[Week 07 拉普拉斯变换]] |
 | 8 | 拉普拉斯技巧（Heaviside、δ、导数/积分变换） | 时间移位、部分分式、IVP | [[Week 08 拉普拉斯变换应用]] |
-| 9 | 卷积 + ODE 幂级数解入门 | 卷积定理、幂级数解 ODE | [[W9_PLACEHOLDER]] |
-| 10 | Legendre 方程与 Frobenius 方法 | 幂级数/广义幂级数解 | [[W10_PLACEHOLDER]] |
+| 9 | 卷积 + ODE 幂级数解入门 | 卷积定理、幂级数解 ODE | [[Week 09 卷积与幂级数解法]] |
+| 10 | Legendre 方程与 Frobenius 方法 | 幂级数/广义幂级数解 | [[Week 10 勒让德方程]] |
 | 11 | Bessel 方程与 Jν、Yν | Bessel 函数性质与求解 | [[Week 11 贝塞尔方程]] |
 | 12 | 半整数阶 Bessel、用 Bessel 方程解 ODE、Sturm-Liouville | 综合题 | [[W12_PLACEHOLDER]] |
 
@@ -80,7 +80,7 @@ course: MTH101 Engineering Mathematics I
 - [[Week 06 奇点分类与留数定理]]
 - [[Week 07 拉普拉斯变换]]
 - [[Week 08 拉普拉斯变换应用]]
-- [[W9_PLACEHOLDER]]
-- [[W10_PLACEHOLDER]]
+- [[Week 09 卷积与幂级数解法]]
+- [[Week 10 勒让德方程]]
 - [[Week 11 贝塞尔方程]]
 - [[W12_PLACEHOLDER]]
