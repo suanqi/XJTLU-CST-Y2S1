@@ -11,12 +11,14 @@
             "id": "3110a272bb4d91fa",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "CST/EEE104/Lecture/Lecture20g.pdf"
+                "file": "CST/EEE104/Note/Lecture 16 同步计数器.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Lecture20g"
+              "icon": "lucide-file",
+              "title": "Lecture 16 同步计数器"
             }
           }
         ]
@@ -228,6 +230,7 @@
   },
   "active": "3110a272bb4d91fa",
   "lastOpenFiles": [
+    "CST/EEE104/Lecture/Lecture20g.pdf",
     "CST/EEE104/Final Exam/544.2025-2026_EEE104_R_S1.pdf",
     "CST/EEE104/Final Exam/543.2025-2026_EEE104_F_S1.pdf",
     "CST/EEE104/Final Exam/44.2024-2025_EEE104_R_S1_B.pdf",
@@ -256,7 +259,6 @@
     "CST/EEE103/Note/Week7 RC与RL电路.md",
     "CST/EEE103/Note/Week9 正弦稳态分析.md",
     "CST/SOE104/Note/Week 12 递归.md",
-    "CST/CCT009/第十一专题：工业革命与康乾盛世.pptx",
     "CST/SOE104/Note/Week 10 文件IO与集合.md",
     "CST/SOE104/Note/Week 09 抽象类接口与异常.md",
     "CST/SOE104/Note/Week 08 对象进阶与继承.md",
