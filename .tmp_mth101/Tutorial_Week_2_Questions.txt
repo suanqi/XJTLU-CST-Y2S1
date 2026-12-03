@@ -1,58 +1,0 @@
- MTH101:                 Tutorial 2
-
-
-Xi’an Jiaotong-Liverpool University, Suzhou
-
-
-
-
-                       MTH101:    Tutorial 2   1/6
-1. Find out, and give reasons, whether f (z) is continuous at z = 0
-if f (0) = 0 and for z ̸= 0 the function f is equal to
-(1) (Im z 2 )/|z|2 .
-(2) (Re z 2 )/|z|.
-
-
-
-
-                                   MTH101:   Tutorial 2               2/6
-2. Determine whether f (z) is differentiable at 0 in the following
-cases. If yes, then find f ′ (0). If not, then state the reason why.
-(1) f (z) = i(1 − z)n , n ∈ N.
-(2) f (z) = Re z.
-(3) f (z) = (z − i)/(z + i).
-
-
-
-
-                                     MTH101:   Tutorial 2              3/6
-3. For the following complex functions f , find u := Re f and
-v := Im f .
-(1) f (z) = |z|2 + z̄ − 5z,
-            1
-(2) f (z) = .
-            z̄
-
-
-
-
-                                   MTH101:   Tutorial 2         4/6
-4. Are the following functions f analytic? If so, then state the set
-on which f is analytic.
-(1) f (z) = iz z̄.
-(2) f (z) = e y (sin x + i cos x).
-(3) f (z) = 1/(z − z 5 ).
-
-
-
-
-                                     MTH101:   Tutorial 2              5/6
-5. Verify that the function v (x, y ) = xy is harmonic and find an
-analytic function f = u + iv , where u : R2 → R is real-valued and
-twice continuously differentiable.
-
-
-
-
-                                   MTH101:   Tutorial 2              6/6
-
