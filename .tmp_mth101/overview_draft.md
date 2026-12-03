@@ -21,17 +21,17 @@ course: MTH101 Engineering Mathematics I
 
 | Week | 主题 Topic | Tutorial | 笔记 Note |
 |---|---|---|---|
-| 1 | 复数与几何表示 Complex Numbers | 复数四则运算、共轭、模与辐角 | [[W1_PLACEHOLDER]] |
-| 2 | 复导数、C-R 方程、拉普拉斯方程 | 解析性判定、调和函数 | [[W2_PLACEHOLDER]] |
-| 3 | 初等复函数与线积分 | 参数化求线积分 | [[W3_PLACEHOLDER]] |
-| 4 | 柯西积分定理与积分公式 | 柯西积分公式求环路积分 | [[W4_PLACEHOLDER]] |
-| 5 | 幂级数与洛朗级数 | Taylor / Laurent 展开 | [[W5_PLACEHOLDER]] |
-| 6 | 奇点、零点与留数积分 | 留数定理求积分 | [[W6_PLACEHOLDER]] |
-| 7 | 拉普拉斯变换入门 | 求 L、L⁻¹、解 IVP | [[W7_PLACEHOLDER]] |
-| 8 | 拉普拉斯技巧（Heaviside、δ、导数/积分变换） | 时间移位、部分分式、IVP | [[W8_PLACEHOLDER]] |
+| 1 | 复数与几何表示 Complex Numbers | 复数四则运算、共轭、模与辐角 | [[Week 01 复数与极坐标]] |
+| 2 | 复导数、C-R 方程、拉普拉斯方程 | 解析性判定、调和函数 | [[Week 02 解析函数与CR方程]] |
+| 3 | 初等复函数与线积分 | 参数化求线积分 | [[Week 03 初等函数与复积分]] |
+| 4 | 柯西积分定理与积分公式 | 柯西积分公式求环路积分 | [[Week 04 柯西定理与积分公式]] |
+| 5 | 幂级数与洛朗级数 | Taylor / Laurent 展开 | [[Week 05 泰勒与洛朗级数]] |
+| 6 | 奇点、零点与留数积分 | 留数定理求积分 | [[Week 06 奇点分类与留数定理]] |
+| 7 | 拉普拉斯变换入门 | 求 L、L⁻¹、解 IVP | [[Week 07 拉普拉斯变换]] |
+| 8 | 拉普拉斯技巧（Heaviside、δ、导数/积分变换） | 时间移位、部分分式、IVP | [[Week 08 拉普拉斯变换应用]] |
 | 9 | 卷积 + ODE 幂级数解入门 | 卷积定理、幂级数解 ODE | [[W9_PLACEHOLDER]] |
 | 10 | Legendre 方程与 Frobenius 方法 | 幂级数/广义幂级数解 | [[W10_PLACEHOLDER]] |
-| 11 | Bessel 方程与 Jν、Yν | Bessel 函数性质与求解 | [[W11_PLACEHOLDER]] |
+| 11 | Bessel 方程与 Jν、Yν | Bessel 函数性质与求解 | [[Week 11 贝塞尔方程]] |
 | 12 | 半整数阶 Bessel、用 Bessel 方程解 ODE、Sturm-Liouville | 综合题 | [[W12_PLACEHOLDER]] |
 
 ## 二、三大板块复习路线
@@ -72,15 +72,15 @@ course: MTH101 Engineering Mathematics I
 4. **易错点**（详见各周笔记）：辐角主值范围、$\ln z$ 多值性、C-R 方程只是可导必要条件（配合连续偏导才充分）、洛朗级数环域不同展开不同、留数计算（极点阶数）、部分分式覆盖因子、Frobenius 指标方程两解相差整数时第二个解的形式。
 
 ## 五、分周笔记
-- [[W1_PLACEHOLDER]]
-- [[W2_PLACEHOLDER]]
-- [[W3_PLACEHOLDER]]
-- [[W4_PLACEHOLDER]]
-- [[W5_PLACEHOLDER]]
-- [[W6_PLACEHOLDER]]
-- [[W7_PLACEHOLDER]]
-- [[W8_PLACEHOLDER]]
+- [[Week 01 复数与极坐标]]
+- [[Week 02 解析函数与CR方程]]
+- [[Week 03 初等函数与复积分]]
+- [[Week 04 柯西定理与积分公式]]
+- [[Week 05 泰勒与洛朗级数]]
+- [[Week 06 奇点分类与留数定理]]
+- [[Week 07 拉普拉斯变换]]
+- [[Week 08 拉普拉斯变换应用]]
 - [[W9_PLACEHOLDER]]
 - [[W10_PLACEHOLDER]]
-- [[W11_PLACEHOLDER]]
+- [[Week 11 贝塞尔方程]]
 - [[W12_PLACEHOLDER]]

@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 371.5383834838867
+    "width": 371.5383834838867,
+    "collapsed": true
   },
   "right": {
     "id": "c16c3722a219e0da",
@@ -230,6 +231,15 @@
   },
   "active": "3110a272bb4d91fa",
   "lastOpenFiles": [
+    "CST/MTH101/Note/Week 03 初等函数与复积分.md",
+    "CST/MTH101/Note/Week 11 贝塞尔方程.md",
+    "CST/MTH101/Note/Week 07 拉普拉斯变换.md",
+    "CST/MTH101/Note/Week 05 泰勒与洛朗级数.md",
+    "CST/MTH101/Note/Week 01 复数与极坐标.md",
+    "CST/MTH101/Note/Week 08 拉普拉斯变换应用.md",
+    "CST/MTH101/Note/Week 02 解析函数与CR方程.md",
+    "CST/MTH101/Note/Week 06 奇点分类与留数定理.md",
+    "CST/MTH101/Note/Week 04 柯西定理与积分公式.md",
     "CST/MTH101/Note",
     "CST/MTH101/新建文件夹",
     "CST/EEE104/Note/Lecture 19 双向移位寄存器与移位计数器.md",
@@ -245,7 +255,6 @@
     "CST/CCT009/第九专题：郑和与哥伦布.pptx",
     "CST/CCT009/《郑和与哥伦布》预习材料.pdf",
     "CST/CCT009/第八专题：书院与大学.ppt",
-    "CST/CCT009/《书院与大学》预习材料.pdf",
     "CST/SOE104/Note/Week 10 文件IO与集合.md",
     "CST/SOE104/Note/Week 09 抽象类接口与异常.md",
     "CST/SOE104/Note/Week 08 对象进阶与继承.md",
@@ -267,14 +276,6 @@
     "CST/CSI101/Note/期末复习/W11 加法器锁存器与触发器.md",
     "CST/CSI101/Note/期末复习/W10 数字电子电路与逻辑门.md",
     "CST/EEE104/Note/Lecture 18 移位寄存器.md",
-    "CST/EEE104/Note/Lecture 12 译码编码与数据选择（教材补充）.md",
-    "CST/EEE104/Note/Lecture 11 加法器与比较器（教材补充）.md",
-    "CST/EEE104/Note/Lecture 17 级联计数器·译码与应用.md",
-    "file:C:/Users/lenovo/Downloads/2026 APMCM Problems/output/copernicus/README.md",
-    "CST/EEE103/Note/Week11-12 s域电路分析（拉普拉斯变换）.md",
-    "CST/SOE104/Group Project/SOE104 第一次小组会议_项目概要.md",
-    "file:C:/Users/lenovo/Documents/xwechat_files/wxid_r9ixxnk8vbtn22_561e/msg/file/2026-11/EngiMate_Week13_Presentation_Pack/EngiMate_Week13_Presentation_Pack/ISA104 Week 13 EngiMate 英文演讲稿.md",
-    "CST/EEE103/Note/Week10 交流电路功率分析.md",
-    "CST/EEE104/Note/Lecture 14 边沿触发器.md"
+    "CST/EEE104/Note/Lecture 12 译码编码与数据选择（教材补充）.md"
   ]
 }
