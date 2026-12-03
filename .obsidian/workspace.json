@@ -11,14 +11,12 @@
             "id": "3110a272bb4d91fa",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "CST/EEE104/Note/Lecture 20 期末总复习.md",
-                "mode": "source",
-                "source": false
+                "file": "CST/EEE104/Lecture/Lecture20g.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Lecture 20 期末总复习"
+              "icon": "lucide-file-text",
+              "title": "Lecture20g"
             }
           }
         ]
@@ -83,8 +81,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 371.5383834838867,
-    "collapsed": true
+    "width": 371.5383834838867
   },
   "right": {
     "id": "c16c3722a219e0da",
@@ -231,6 +228,7 @@
   },
   "active": "3110a272bb4d91fa",
   "lastOpenFiles": [
+    "CST/EEE104/Note/Lecture 20 期末总复习.md",
     "CST/MTH101/Note/00 MTH101 期末复习总览.md",
     "CST/MTH101/Note/Week 12 贝塞尔应用与SL问题.md",
     "CST/MTH101/Note/Week 10 勒让德方程.md",
@@ -247,7 +245,6 @@
     "CST/MTH101/Note",
     "CST/MTH101/新建文件夹",
     "CST/EEE104/Note/Lecture 19 双向移位寄存器与移位计数器.md",
-    "CST/EEE104/Note/Lecture 20 期末总复习.md",
     "CST/EEE103/Note/Week7 RC与RL电路.md",
     "CST/EEE103/Note/Week9 正弦稳态分析.md",
     "CST/SOE104/Note/Week 12 递归.md",
