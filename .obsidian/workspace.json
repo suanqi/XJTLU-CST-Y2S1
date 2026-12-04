@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CST/MTH101/Note/Week 01 复数与极坐标.md",
+                "file": "CST/MTH101/Note/Week 02 解析函数与CR方程.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Week 01 复数与极坐标"
+              "title": "Week 02 解析函数与CR方程"
             }
           }
         ]
@@ -231,8 +231,8 @@
   },
   "active": "3110a272bb4d91fa",
   "lastOpenFiles": [
-    "CST/MTH101/Note/00 MTH101 期末复习总览.md",
     "CST/MTH101/Note/Week 01 复数与极坐标.md",
+    "CST/MTH101/Note/00 MTH101 期末复习总览.md",
     "CST/EEE104/Note/Lecture 16 同步计数器.md",
     "CST/EEE104/Lecture/Lecture20g.pdf",
     "CST/EEE104/Final Exam/544.2025-2026_EEE104_R_S1.pdf",
