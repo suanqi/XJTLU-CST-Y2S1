@@ -200,9 +200,13 @@
                     {
                       "tabId": "tab-1795877144309-smhmajg",
                       "conversationId": "conv-1795877255214-3nxi8a8ag"
+                    },
+                    {
+                      "tabId": "tab-1796458148229-pdyxcon",
+                      "conversationId": "conv-1796458167690-5jcpot7hu"
                     }
                   ],
-                  "activeTabId": "tab-1795877144309-smhmajg"
+                  "activeTabId": "tab-1796458148229-pdyxcon"
                 }
               },
               "icon": "bot",
