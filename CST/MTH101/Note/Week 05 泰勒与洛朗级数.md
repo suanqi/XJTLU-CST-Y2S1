@@ -38,10 +38,10 @@ $$\sum_{n=0}^{\infty} a_n(z-z_0)^n$$
 
 **求收敛半径的两种方法：**
 
-| 方法 | 极限 | 收敛半径 | 约定 |
-| --- | --- | --- | --- |
-| 比值法（Ratio Test） | $L^*=\displaystyle\lim_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|$ | $R=\dfrac{1}{L^*}$ | $L^*=0\Rightarrow R=\infty$；$L^*=\infty\Rightarrow R=0$ |
-| 根值法（Root Test） | $\tilde L=\displaystyle\lim_{n\to\infty}\sqrt[n]{|a_n|}$ | $R=\dfrac{1}{\tilde L}$ | 同上 |
+| 方法              | 极限                                                | 收敛半径                      | 约定  |                         |                                                         |
+| --------------- | ------------------------------------------------- | ------------------------- | --- | ----------------------- | ------------------------------------------------------- |
+| 比值法（Ratio Test） | $L^*=\displaystyle\lim_{n\to\infty}\left$         | \frac{a_{n+1}}{a_n}\right | $   | $R=\dfrac{1}{L^*}$      | $L^*=0\Rightarrow R=\infty$；$L^*=\infty\Rightarrow R=0$ |
+| 根值法（Root Test）  | $\tilde L=\displaystyle\lim_{n\to\infty}\sqrt[n]{ | a_n                       | }$  | $R=\dfrac{1}{\tilde L}$ | 同上                                                      |
 
 > ⚠️ 两种方法都是对**系数** $a_n$（不含 $(z-z_0)^n$ 部分）取极限，且最后要**取倒数**。
 
