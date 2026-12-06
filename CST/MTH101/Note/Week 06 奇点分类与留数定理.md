@@ -37,12 +37,12 @@ $$f(z)=\sum_{n=0}^{\infty} a_n(z-z_0)^{n}+\sum_{n=1}^{\infty}\frac{b_n}{(z-z_0)^
 
 其中 $\sum_{n=1}^{\infty}\frac{b_n}{(z-z_0)^{n}}$ 称为 **主部（principal part）**。按主部项数分类：
 
-| 主部情况 | 奇点类型 |
-|---|---|
-| 主部只有**有限多项**：$\dfrac{b_1}{z-z_0}+\dfrac{b_2}{(z-z_0)^2}+\cdots+\dfrac{b_m}{(z-z_0)^m}$，且 $b_m\neq 0$ | **$m$ 阶极点（pole of order $m$）** |
-| 主部有限且 $m=1$ | **简单极点（simple pole）** |
-| 主部有**无限多个非零项** | **本性奇点（isolated essential singularity）** |
-| 主部**没有项**（全部 $b_n=0$） | **可去奇点（removable singularity）** |
+| 主部情况                                                                                                 | 奇点类型                                     |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------- |
+| 主部只有**有限多项**：$\dfrac{b_1}{z-z_0}+\dfrac{b_2}{(z-z_0)^2}+\cdots+\dfrac{b_m}{(z-z_0)^m}$，且 $b_m\neq 0$ | **$m$ 阶极点（pole of order $m$）**           |
+| 主部有限且 $m=1$                                                                                          | **简单极点（simple pole）**                    |
+| 主部有**无限多个非零项**                                                                                       | **本性奇点（isolated essential singularity）** |
+| 主部**没有项**（全部 $b_n=0$）                                                                                | **可去奇点（removable singularity）**          |
 
 > 判断套路：把 $f$ 在 $z_0$ 附近展开成 Laurent 级数，数一数负幂项的个数即可。
 
