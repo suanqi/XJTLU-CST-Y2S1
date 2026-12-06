@@ -210,14 +210,7 @@ $$\frac{1}{1-z}=\frac{1}{z\left(\frac1z-1\right)}=-\frac1z\cdot\frac{1}{1-\frac1
 ---
 
 ## 二、典型例题（Tutorial 5）
-
-### 题型 A：利用已知级数求泰勒级数（考点：泰勒展开、收敛半径）
-
-**例 T1** 求 $f(z)=\dfrac{1}{4-z}$ 以 $z_0=7$ 为中心的泰勒级数，并求其收敛范围。
-
-**思路**：化成以 $(z-7)$ 为变量的几何级数。
-
-$$f(z)=\frac{1}{4-z}=\frac{1}{-3-(z-7)}=-\frac13\cdot\frac{1}{1-\left(-\frac{z-7}{3}\right)}=-\frac13\sum_{n=0}^{\infty}\left(-\frac{z-7}{3}\right)^n$$
+？ght)}=-\frac13\sum_{n=0}^{\infty}\left(-\frac{z-7}{3}\right)^n$$
 
 **答案**：
 
