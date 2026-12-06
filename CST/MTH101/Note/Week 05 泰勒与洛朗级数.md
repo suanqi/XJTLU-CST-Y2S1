@@ -100,15 +100,15 @@ $$R=|z_0-z^*|$$
 
 #### 3.3 常用泰勒 / 麦克劳林级数（必背）
 
-| 函数 | 麦克劳林级数 | 收敛域 / 收敛半径 |
-| --- | --- | --- |
-| $\dfrac{1}{1-z}$（几何级数） | $\displaystyle\sum_{n=0}^{\infty}z^n$ | $\|z\|<1$，$R=1$（奇点 $z^*=1$） |
-| $e^z$ | $\displaystyle\sum_{n=0}^{\infty}\frac{z^n}{n!}$ | 全体 $\mathbb C$（整函数，$R=\infty$） |
-| $\operatorname{Ln}(1+z)$ | $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n}z^n$ | $\|z\|<1$（最近奇点 $z^*=-1$） |
-| $\cos z$ | $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n)!}z^{2n}$ | 全体 $\mathbb C$（$R=\infty$） |
-| $\sin z$ | $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)!}z^{2n+1}$ | 全体 $\mathbb C$（$R=\infty$） |
-| $\cosh z$ | $\displaystyle\sum_{n=0}^{\infty}\frac{1}{(2n)!}z^{2n}$ | 全体 $\mathbb C$（$R=\infty$） |
-| $\sinh z$ | $\displaystyle\sum_{n=0}^{\infty}\frac{1}{(2n+1)!}z^{2n+1}$ | 全体 $\mathbb C$（$R=\infty$） |
+| 函数                       | 麦克劳林级数                                                           | 收敛域 / 收敛半径                     |
+| ------------------------ | ---------------------------------------------------------------- | ------------------------------ |
+| $\dfrac{1}{1-z}$（几何级数）   | $\displaystyle\sum_{n=0}^{\infty}z^n$                            | $\|z\|<1$，$R=1$（奇点 $z^*=1$）    |
+| $e^z$                    | $\displaystyle\sum_{n=0}^{\infty}\frac{z^n}{n!}$                 | 全体 $\mathbb C$（整函数，$R=\infty$） |
+| $\operatorname{Ln}(1+z)$ | $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n}z^n$        | $\|z\|<1$（最近奇点 $z^*=-1$）       |
+| $\cos z$                 | $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n)!}z^{2n}$     | 全体 $\mathbb C$（$R=\infty$）     |
+| $\sin z$                 | $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)!}z^{2n+1}$ | 全体 $\mathbb C$（$R=\infty$）     |
+| $\cosh z$                | $\displaystyle\sum_{n=0}^{\infty}\frac{1}{(2n)!}z^{2n}$          | 全体 $\mathbb C$（$R=\infty$）     |
+| $\sinh z$                | $\displaystyle\sum_{n=0}^{\infty}\frac{1}{(2n+1)!}z^{2n+1}$      | 全体 $\mathbb C$（$R=\infty$）     |
 
 说明：
 
