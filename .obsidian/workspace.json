@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CST/MTH101/Note/Week 05 泰勒与洛朗级数.md",
+                "file": "CST/MTH101/Note/Week 06 奇点分类与留数定理.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Week 05 泰勒与洛朗级数"
+              "title": "Week 06 奇点分类与留数定理"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 371.5383834838867
+    "width": 371.5383834838867,
+    "collapsed": true
   },
   "right": {
     "id": "c16c3722a219e0da",
@@ -234,8 +235,8 @@
   },
   "active": "3110a272bb4d91fa",
   "lastOpenFiles": [
-    "file:C:/Users/lenovo/Downloads/16977066162211/Word2VecTransE妗堜緥/README.md",
     "CST/MTH101/Note/Week 05 泰勒与洛朗级数.md",
+    "file:C:/Users/lenovo/Downloads/16977066162211/Word2VecTransE妗堜緥/README.md",
     "CST/MTH101/Note/Week 04 柯西定理与积分公式.md",
     "CST/MTH101/Note/Week 03 初等函数与复积分.md",
     "CST/MTH101/Note/Week 02 解析函数与CR方程.md",
