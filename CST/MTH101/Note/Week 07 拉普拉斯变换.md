@@ -121,20 +121,20 @@ $$f(t)=\mathcal{L}^{-1}[F](t),\quad\text{或简写 } f=\mathcal{L}^{-1}[F].$$
 
 #### 2.2 常用 Laplace 变换表
 
-| $f(t)$ | $F(s)=\mathcal{L}[f](s)$ | 条件 |
-| :--- | :--- | :--- |
-| $1$ | $\dfrac{1}{s}$ | $s>0$ |
-| $e^{\alpha t}$ | $\dfrac{1}{s-\alpha}$ | $s>\alpha$ |
-| $\cos\omega t$ | $\dfrac{s}{s^2+\omega^2}$ | $s>0$ |
-| $\sin\omega t$ | $\dfrac{\omega}{s^2+\omega^2}$ | $s>0$ |
-| $\cosh\alpha t$ | $\dfrac{s}{s^2-\alpha^2}$ | $s>|\alpha|$ |
-| $\sinh\alpha t$ | $\dfrac{\alpha}{s^2-\alpha^2}$ | $s>|\alpha|$ |
-| $t^n$（$n=0,1,2,\dots$） | $\dfrac{n!}{s^{n+1}}$ | $s>0$ |
-| $t^{\alpha}$（$\alpha>0$） | $\dfrac{\Gamma(\alpha+1)}{s^{\alpha+1}}$ | $s>0$ |
-| $e^{\alpha t}\cos\omega t$ | $\dfrac{s-\alpha}{(s-\alpha)^2+\omega^2}$ | $s>\alpha$ |
-| $e^{\alpha t}\sin\omega t$ | $\dfrac{\omega}{(s-\alpha)^2+\omega^2}$ | $s>\alpha$ |
-| $1-\cos\omega t$（Tutorial 补充） | $\dfrac{\omega^2}{s(s^2+\omega^2)}$ | $s>0$ |
-| $f(t-a)u(t-a)$（Tutorial 补充，时移） | $e^{-as}F(s)$ | — |
+| $f(t)$                         | $F(s)=\mathcal{L}[f](s)$                  | 条件         |
+| :----------------------------- | :---------------------------------------- | :--------- |
+| $1$                            | $\dfrac{1}{s}$                            | $s>0$      |
+| $e^{\alpha t}$                 | $\dfrac{1}{s-\alpha}$                     | $s>\alpha$ |
+| $\cos\omega t$                 | $\dfrac{s}{s^2+\omega^2}$                 | $s>0$      |
+| $\sin\omega t$                 | $\dfrac{\omega}{s^2+\omega^2}$            | $s>0$      |
+| $\cosh\alpha t$                | $\dfrac{s}{s^2-\alpha^2}$                 | $s>\alpha$ |
+| $\sinh\alpha t$                | $\dfrac{\alpha}{s^2-\alpha^2}$            | $s>\alpha$ |
+| $t^n$（$n=0,1,2,\dots$）         | $\dfrac{n!}{s^{n+1}}$                     | $s>0$      |
+| $t^{\alpha}$（$\alpha>0$）       | $\dfrac{\Gamma(\alpha+1)}{s^{\alpha+1}}$  | $s>0$      |
+| $e^{\alpha t}\cos\omega t$     | $\dfrac{s-\alpha}{(s-\alpha)^2+\omega^2}$ | $s>\alpha$ |
+| $e^{\alpha t}\sin\omega t$     | $\dfrac{\omega}{(s-\alpha)^2+\omega^2}$   | $s>\alpha$ |
+| $1-\cos\omega t$（Tutorial 补充）  | $\dfrac{\omega^2}{s(s^2+\omega^2)}$       | $s>0$      |
+| $f(t-a)u(t-a)$（Tutorial 补充，时移） | $e^{-as}F(s)$                             | —          |
 
 #### 2.3 Gamma 函数与 $t^{\alpha}$ 的变换
 
