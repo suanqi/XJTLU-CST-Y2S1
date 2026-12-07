@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CST/EEE103/Note/Week2 电压与电流定律.md",
+                "file": "CST/EEE103/Note/Week4 常用电路分析技巧.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Week2 电压与电流定律"
+              "title": "Week4 常用电路分析技巧"
             }
           }
         ]
@@ -235,6 +235,8 @@
   },
   "active": "3110a272bb4d91fa",
   "lastOpenFiles": [
+    "CST/EEE103/Note/Week3 节点与网孔分析.md",
+    "CST/EEE103/Note/Week2 电压与电流定律.md",
     "CST/EEE103/Note/Week1 基础元件与电路.md",
     "CST/SOE104/Note/Week 12 递归.md",
     "CST/MTH101/Note/Week 06 奇点分类与留数定理.md",
@@ -269,8 +271,6 @@
     "CST/SOE104/Note/Week 10 文件IO与集合.md",
     "CST/SOE104/Note/Week 09 抽象类接口与异常.md",
     "CST/SOE104/Note/Week 08 对象进阶与继承.md",
-    "CST/SOE104/Note/Week 06 对象入门.md",
-    "file:C:/Users/lenovo/Documents/xwechat_files/wxid_r9ixxnk8vbtn22_561e/msg/file/2026-11/q5 交接包 v1.1.1/q5 交接包 v1.1.1/00_先读我.md",
     "CST/EEE104/Note/assets/L20-p08.png",
     "CST/EEE104/Note/assets/L20-p32-2.png",
     "CST/EEE104/Note/assets/L20-p32-1.png",
