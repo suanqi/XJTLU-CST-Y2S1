@@ -245,7 +245,7 @@ $$f(t)=\sin(3t)-3t\cos(3t)-\big[\sin(3t-6)-3(t-2)\cos(3t-6)\big]\,u(t-2).$$
 
 **(2)** $\displaystyle F(s)=\frac{3e^{-s}+e^{-3s}}{s^3+4s}=\frac{3e^{-s}+e^{-3s}}{s(s^2+4)}$。
 
-**思路**：先求 $L^{-1}\Big[\dfrac{1}{s(s^2+2^2)}\Big]=\dfrac{1}{4}[1-\cos(2t)]$（可用部分分式 $\dfrac{1}{s(s^2+4)}=\dfrac{1}{4}\Big(\dfrac{1}{s}-\dfrac{s}{s^2+4}\Big)$ 验证），再做平移。
+**思路**：先求 $L^{-1}\Big[\dfrac{1}{s(s^2+2^2)}\Big]=\dfrac{1}{4}[1-\cos(2t)]$（可用部分分式 $\dfrac{1}{s(s^2+4)}=\dfrac{1}{4}\Big(\dfrac{1}{s}-\dfrac{s}{s^2+4}\Big)$ 验 byh证），再做平移。
 **答案**：
 $$f(t)=\frac{3}{4}\big[1-\cos(2t-2)\big]\,u(t-1)+\frac{1}{4}\big[1-\cos(2t-6)\big]\,u(t-3).$$
 
