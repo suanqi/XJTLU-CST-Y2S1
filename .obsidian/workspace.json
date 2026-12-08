@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CST/MTH101/Note/Week 09 卷积与幂级数解法.md",
+                "file": "CST/MTH101/Note/Week 08 拉普拉斯变换应用.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Week 09 卷积与幂级数解法"
+              "title": "Week 08 拉普拉斯变换应用"
             }
           }
         ]
@@ -235,6 +235,7 @@
   },
   "active": "3110a272bb4d91fa",
   "lastOpenFiles": [
+    "CST/MTH101/Note/Week 09 卷积与幂级数解法.md",
     "CST/MTH101/Note/Week 08 拉普拉斯变换应用.md",
     "CST/MTH101/Note/00 MTH101 期末复习总览.md",
     "CST/MTH101/Note/Week 07 拉普拉斯变换.md",
@@ -264,7 +265,6 @@
     "CST/EEE104/Note/Lecture 20 期末总复习.md",
     "CST/MTH101/Note/Week 12 贝塞尔应用与SL问题.md",
     "CST/MTH101/Note/Week 10 勒让德方程.md",
-    "CST/MTH101/Note/Week 09 卷积与幂级数解法.md",
     "CST/MTH101/Note/Week 11 贝塞尔方程.md",
     "CST/EEE104/Note/Lecture 19 双向移位寄存器与移位计数器.md",
     "CST/EEE103/Note/Week7 RC与RL电路.md",
